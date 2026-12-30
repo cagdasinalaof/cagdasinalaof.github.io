@@ -22,7 +22,7 @@
   "hero": {
     "eyebrow": "INDEPENDENT RESEARCH & OPEN-SOURCE ENGINEERING",
     "tagline": "Evidence before confidence.",
-    "thesis": "I am an independent researcher, software developer and author. I build research software and defensive tools that put independent evidence ahead of model confidence, and I document what each one does not show.",
+    "thesis": "I am an independent researcher, software developer and author. I build research software and defensive tools that put independent evidence ahead of model confidence. I document the scope, evidence and limitations of each project.",
     "caption": "FIG. 01 — GLOBAL CITY INDEX · GEOGRAPHIC ILLUSTRATION, NOT LIVE DATA",
     "alt": "Interactive globe with city markers: İzmir, İstanbul, Seoul, London, Paris and Singapore.",
     "globe_locale": "en"
@@ -42,11 +42,11 @@
   },
   "projects": {
     "title": "Flagship projects",
-    "intro": "Each entry states what the software does, what evidence is published and what it does not claim.",
+    "intro": "Each project includes an overview, published evidence and the scope of its findings.",
     "does": "What it does",
     "evidence": "Published evidence",
     "origin": "Origin",
-    "limits": "Not claimed",
+    "limits": "Scope and limitations",
     "items": {
       "bvl": {
         "status": "Early-stage prototype",
@@ -76,7 +76,7 @@
   },
   "repos": {
     "title": "All public repositories",
-    "intro": "Generated from a validated snapshot of public GitHub metadata. The project descriptions above are curated separately and do not change with it.",
+    "intro": "This list reflects the validated public GitHub metadata. Project descriptions are maintained separately.",
     "bio": "Profile text on GitHub",
     "untranslated": "English text from GitHub",
     "none": "No description published",
@@ -158,7 +158,7 @@
         "Bounded, local and defensive work on authorised material"
       ]
     ],
-    "labels": "How claims are labelled",
+    "labels": "Types of evidence",
     "labels_items": [
       [
         "Observed evidence",

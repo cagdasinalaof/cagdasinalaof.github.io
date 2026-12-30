@@ -15,9 +15,10 @@ class ProfileSections(unittest.TestCase):
             self.assertLess(output.index('id="books"'), output.index('id="about"'))
             self.assertLess(output.index('id="about"'), output.index('id="projects"'))
             self.assertLess(output.index('id="api"'), output.index('id="discovery"'))
-            self.assertIn(profile.COPY[page['key']][4], output)
+            self.assertIn(f'<h2 id="h-about">{profile.COPY[page["key"]][0]}</h2>', output)
+            self.assertNotIn('<article class="card profile-summary"><p class="mono">', output)
             self.assertIn(snap['profile']['bio'].replace('&','&amp;'), output)
-            self.assertIn(profile.COPY[page['key']][13], output)
+            self.assertIn(profile.COPY[page['key']][12], output)
             self.assertIn('/.well-known/ard.json', output)
             self.assertIn('/llms.txt', output)
 

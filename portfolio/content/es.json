@@ -22,7 +22,7 @@
   "hero": {
     "eyebrow": "INVESTIGACIÓN INDEPENDIENTE E INGENIERÍA DE CÓDIGO ABIERTO",
     "tagline": "La evidencia antes que la confianza.",
-    "thesis": "Soy investigador independiente, desarrollador de software y autor. Creo software de investigación y herramientas defensivas que anteponen la evidencia independiente a la confianza del modelo, y dejo por escrito lo que cada una no demuestra.",
+    "thesis": "Soy investigador independiente, desarrollador de software y autor. Creo software de investigación y herramientas defensivas que anteponen la evidencia independiente a la confianza del modelo. Documento el alcance, la evidencia y las limitaciones de cada proyecto.",
     "caption": "FIG. 01 — ÍNDICE GLOBAL DE CIUDADES · ILUSTRACIÓN GEOGRÁFICA, NO DATOS EN DIRECTO",
     "alt": "Globo interactivo con marcadores de İzmir, İstanbul, Seúl, Londres, París y Singapur.",
     "globe_locale": "es"
@@ -42,11 +42,11 @@
   },
   "projects": {
     "title": "Proyectos destacados",
-    "intro": "Cada ficha indica qué hace el software, qué evidencia se ha publicado y qué no se afirma.",
+    "intro": "Cada proyecto presenta su propósito, la evidencia publicada y el alcance de sus resultados.",
     "does": "Qué hace",
     "evidence": "Evidencia publicada",
     "origin": "Origen",
-    "limits": "No se afirma",
+    "limits": "Alcance y limitaciones",
     "items": {
       "bvl": {
         "status": "Prototipo inicial",
@@ -76,7 +76,7 @@
   },
   "repos": {
     "title": "Todos los repositorios públicos",
-    "intro": "Lista generada a partir de una instantánea validada de los metadatos públicos de GitHub. Las descripciones de los proyectos de arriba se preparan aparte y no cambian con ella.",
+    "intro": "Esta lista refleja los metadatos públicos de GitHub verificados. Las descripciones de los proyectos se mantienen por separado.",
     "bio": "Texto del perfil en GitHub",
     "untranslated": "Texto en inglés de GitHub, sin traducir",
     "none": "Sin descripción publicada",
@@ -158,7 +158,7 @@
         "Trabajo defensivo, local y acotado sobre material autorizado"
       ]
     ],
-    "labels": "Cómo se etiquetan las afirmaciones",
+    "labels": "Tipos de evidencia",
     "labels_items": [
       [
         "Evidencia observada",

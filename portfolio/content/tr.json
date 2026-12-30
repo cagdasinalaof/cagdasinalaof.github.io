@@ -22,7 +22,7 @@
   "hero": {
     "eyebrow": "BAĞIMSIZ ARAŞTIRMA VE AÇIK KAYNAK MÜHENDİSLİĞİ",
     "tagline": "Güvenden önce kanıt.",
-    "thesis": "Bağımsız araştırmacı, yazılım geliştirici ve yazarım. Bağımsız kanıtı modelin kendine güveninin önüne koyan araştırma yazılımları ve savunma amaçlı araçlar geliştiriyorum. Her birinin neyi göstermediğini de açıkça yazıyorum.",
+    "thesis": "Bağımsız araştırmacı, yazılım geliştirici ve yazarım. Model güveninden önce bağımsız kanıta öncelik veren araştırma yazılımları ve savunma amaçlı araçlar geliştiriyorum. Her projenin kapsamını, yayımlanan bulgularını ve sınırlarını açıklıyorum.",
     "caption": "ŞEKİL 01 — KÜRESEL ŞEHİR DİZİNİ · COĞRAFİ GÖSTERİM, CANLI VERİ DEĞİL",
     "alt": "İzmir, İstanbul, Seul, Londra, Paris ve Singapur işaretli etkileşimli dünya.",
     "globe_locale": "tr"
@@ -42,11 +42,11 @@
   },
   "projects": {
     "title": "Öne çıkan projeler",
-    "intro": "Her kayıtta yazılımın ne yaptığı, hangi kanıtın yayımlandığı ve neyin iddia edilmediği yazıyor.",
+    "intro": "Her projede yazılımın amacı, yayımlanan bulgular ve çalışmanın kapsamı yer alıyor.",
     "does": "Ne yapıyor",
     "evidence": "Yayımlanan kanıt",
     "origin": "Köken",
-    "limits": "İddia edilmeyen",
+    "limits": "Kapsam ve sınırlar",
     "items": {
       "bvl": {
         "status": "Erken aşama prototip",
@@ -76,7 +76,7 @@
   },
   "repos": {
     "title": "Herkese açık tüm depolar",
-    "intro": "Bu liste, herkese açık GitHub üstverisinin doğrulanmış bir anlık görüntüsünden üretiliyor. Yukarıdaki proje açıklamaları ayrı hazırlanıyor ve bu listeyle birlikte değişmiyor.",
+    "intro": "Bu liste GitHub'daki doğrulanmış herkese açık depo bilgilerine dayanıyor. Proje açıklamaları ayrı olarak güncelleniyor.",
     "bio": "GitHub’daki profil metni",
     "untranslated": "GitHub’daki İngilizce metin, çevrilmedi",
     "none": "Açıklama yayımlanmamış",
@@ -158,7 +158,7 @@
         "Yetki verilmiş içerik üzerinde, sınırları belli, yerel ve savunma amaçlı çalışma"
       ]
     ],
-    "labels": "İddialar nasıl etiketleniyor",
+    "labels": "Kanıt türleri",
     "labels_items": [
       [
         "Gözlenen kanıt",

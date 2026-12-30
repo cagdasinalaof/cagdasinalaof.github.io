@@ -49,6 +49,8 @@ class Contact(unittest.TestCase):
             self.assertIn(f"connect-src {ENDPOINT}",p.csp[0])
             self.assertIn('role="status" aria-live="polite"',html)
             self.assertIn(COPY[page["key"]]["title"],html)
+            if page["key"] == "tr":
+                self.assertIn('<h3 id="h-portfolio-contact">Benimle iletişime geçebilirsiniz</h3>', html)
             self.assertTrue(any('/assets/portfolio-contact.js?v=' in a for a in p.assets))
     def test_blog_documents_unchanged_contact_surface(self):
         for name, data in FILES.items():

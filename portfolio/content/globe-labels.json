@@ -1,7 +1,7 @@
 {
   "en": [
     "Geographic illustration",
-    "Select a city",
+    "City selection",
     "Locations are illustrative, not evidence of an affiliation.",
     "DRAG TO ROTATE",
     "AUTO ROTATION",
@@ -14,11 +14,11 @@
     "POINTS",
     "Locations",
     "City marker",
-    "Interactive globe. Use arrow keys to rotate; choose a location to focus."
+    "Interactive globe. The arrow keys rotate the globe, and selecting a location brings it into focus."
   ],
   "tr": [
     "Coğrafi gösterim",
-    "Bir şehir seçin",
+    "Şehir seçimi",
     "Şehirler örnek konumlardır; kurumsal bağlantı göstermez.",
     "SÜRÜKLEYEREK DÖNDÜR",
     "OTOMATİK DÖNÜŞ",
@@ -31,11 +31,11 @@
     "NOKTA",
     "Şehirler",
     "Şehir işareti",
-    "Etkileşimli dünya. Ok tuşlarıyla döndürün; odaklanmak için şehir seçin."
+    "Etkileşimli dünya. Ok tuşlarıyla döndürebilir ve bir şehir seçerek o konuma odaklanabilirsiniz."
   ],
   "es": [
     "Ilustración geográfica",
-    "Selecciona una ciudad",
+    "Selección de ciudad",
     "Las ubicaciones son ilustrativas; no indican afiliación.",
     "ARRASTRA PARA GIRAR",
     "ROTACIÓN AUTOMÁTICA",
@@ -48,7 +48,7 @@
     "PUNTOS",
     "Ciudades",
     "Marcador de ciudad",
-    "Globo interactivo. Gira con las flechas y selecciona una ciudad."
+    "Globo interactivo. Puede girarlo con las flechas y seleccionar una ciudad."
   ],
   "zh": [
     "地理示意",
@@ -65,7 +65,7 @@
     "个地点",
     "城市",
     "城市标记",
-    "交互式地球。使用方向键旋转，选择城市以聚焦。"
+    "交互式地球。您可以通过方向键旋转，并选择城市进行聚焦。"
   ],
   "ko": [
     "지리적 시각화",
@@ -82,6 +82,6 @@
     "개 위치",
     "도시",
     "도시 표시",
-    "인터랙티브 지구본. 방향키로 회전하고 도시를 선택하세요."
+    "인터랙티브 지구본. 방향키로 회전하거나 도시를 선택하여 해당 위치에 초점을 맞출 수 있습니다."
   ]
 }
