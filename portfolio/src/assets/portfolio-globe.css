@@ -1,0 +1,23 @@
+/* Layout adaptation only: original component map, colours and location markers are preserved. */
+#portfolio-globe.inal-globe{display:block;border:0;border-radius:0;overflow:hidden}
+#portfolio-globe .ig-visual{padding:12px 14px 12px;border:0}
+#portfolio-globe .ig-detail{padding:12px 14px 16px;border-top:1px solid var(--ig-brd)}
+#portfolio-globe .ig-title{font-size:1.05rem;margin:0 0 8px;letter-spacing:0}
+#portfolio-globe .ig-eyebrow{margin:0 0 5px;letter-spacing:0;text-transform:none}
+#portfolio-globe .ig-intro{font-size:.75rem;margin:0 0 10px}
+#portfolio-globe .ig-list-head{margin-bottom:8px;letter-spacing:0}
+#portfolio-globe .ig-list{grid-template-columns:1fr 1fr;gap:6px}
+#portfolio-globe .ig-location{padding:6px;min-height:44px;gap:5px}
+#portfolio-globe .ig-location-name{font-size:.80rem}
+#portfolio-globe .ig-location-country{font-size:.65rem}
+#portfolio-globe .ig-location-detail{display:none}
+#portfolio-globe .ig-controls{justify-content:center;padding:4px 0 8px}
+#portfolio-globe .ig-controls-info{display:none}
+#portfolio-globe .ig-btn{min-height:44px;padding:8px}
+#portfolio-globe .ig-current{padding-top:8px}
+#portfolio-globe .ig-mini-status,#portfolio-globe .ig-chip{font-size:.63rem;letter-spacing:0}
+#portfolio-globe .ig-chip{padding:5px 8px}
+#portfolio-globe .ig-viewport svg{width:100%;aspect-ratio:1;max-width:620px}
+#portfolio-globe .ig-current-label{font-size:.9rem}
+#portfolio-globe .ig-current-country{font-size:.72rem}
+@media (max-width:480px){#portfolio-globe .ig-visual,#portfolio-globe .ig-detail{padding:9px}#portfolio-globe .ig-location{min-height:44px}#portfolio-globe .ig-controls{gap:5px}#portfolio-globe .ig-btn{font-size:.68rem}#portfolio-globe .ig-current{gap:6px}}

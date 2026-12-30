@@ -1,0 +1,490 @@
+/* Edition gallery. Every selector starts with .edition-gallery; nothing here touches the page around it.
+   The panel fills whatever contains it, so give it a full-width parent. It is dark in both themes; the
+   heading and the two links around it follow the system, or a data-theme="light|dark" on any ancestor. */
+
+.edition-gallery {
+  --eg-stylesheet: 1; /* the script checks this before it changes anything */
+  --eg-bg: #f8f8f6;
+  --eg-text: #111315;
+  --eg-secondary: #434952;
+  --eg-accent: #a61c1c;
+  --eg-frame: #0f1318;
+  color-scheme: light;
+
+  --eg-on-frame: #f3f5f7;
+  --eg-on-frame-soft: #b3bcc7;
+  --eg-line: #434952;
+  --eg-bronze: #c4a574;
+  --eg-speed: 220ms;
+
+  container: edition-gallery / inline-size;
+  box-sizing: border-box;
+  inline-size: 100%;
+  min-inline-size: 0;
+  background: var(--eg-bg);
+  color: var(--eg-text);
+  font-family: inherit;
+  line-height: 1.5;
+}
+
+@media (prefers-color-scheme: dark) {
+  .edition-gallery {
+    --eg-bg: #0b0d10;
+    --eg-text: #f3f5f7;
+    --eg-secondary: #b3bcc7;
+    --eg-accent: #f06459;
+    --eg-frame: #07090c;
+    color-scheme: dark;
+  }
+}
+
+.edition-gallery:is([data-theme="light"], [data-theme="light"] *) {
+  --eg-bg: #f8f8f6;
+  --eg-text: #111315;
+  --eg-secondary: #434952;
+  --eg-accent: #a61c1c;
+  --eg-frame: #0f1318;
+  color-scheme: light;
+}
+
+.edition-gallery:is([data-theme="dark"], [data-theme="dark"] *) {
+  --eg-bg: #0b0d10;
+  --eg-text: #f3f5f7;
+  --eg-secondary: #b3bcc7;
+  --eg-accent: #f06459;
+  --eg-frame: #07090c;
+  color-scheme: dark;
+}
+
+.edition-gallery *,
+.edition-gallery *::before,
+.edition-gallery *::after { box-sizing: border-box; }
+
+.edition-gallery :is(h2, h3, p, ul, li, dl, dt, dd) { margin: 0; padding: 0; }
+.edition-gallery ul { list-style: none; }
+
+.edition-gallery :is(.eg-heading, .eg-intro, .eg-more) { padding-inline: var(--eg-gutter, clamp(1rem, 4cqi, 4rem)); }
+
+.edition-gallery .eg-heading {
+  color: var(--eg-text);
+  font-size: clamp(1.75rem, 1.3rem + 1.8cqi, 2.5rem);
+  font-weight: 650;
+  line-height: 1.15;
+  letter-spacing: -0.015em;
+}
+
+.edition-gallery .eg-intro { margin-block: 0.5rem 1.5rem; color: var(--eg-secondary); font-size: 1.0625rem; }
+
+.edition-gallery .eg-more { display: flex; flex-wrap: wrap; column-gap: 1.75rem; margin-block-start: 0.5rem; }
+
+.edition-gallery .eg-more a {
+  display: inline-flex;
+  align-items: center;
+  min-block-size: 44px;
+  color: var(--eg-text);
+  text-decoration: underline;
+  text-decoration-color: var(--eg-accent);
+  text-underline-offset: 0.25em;
+}
+
+.edition-gallery .eg-more a:hover { text-decoration-thickness: 2px; }
+
+/* ---------- The list: what everyone gets, with or without JavaScript ---------- */
+
+.edition-gallery .eg-body {
+  --eg-cover: 140px;
+  --eg-top: 1.75rem;
+  --eg-stage: calc(var(--eg-top) + var(--eg-cover) * 529 / 353 + 1.5rem);
+  --eg-caption: 4rem;
+  --eg-progress: 3.25rem;
+  --eg-band: 19.25rem; /* these four rows are the finished height, held free while the page loads */
+  background: var(--eg-frame);
+  color: var(--eg-on-frame);
+}
+
+.edition-gallery .eg-list { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr)); }
+
+/* One dark tone per edition: a pool of light behind the books, fading into the frame. */
+.edition-gallery .eg-item { --glow: #34465f; --tint: #18263a; min-inline-size: 0; }
+.edition-gallery .eg-item[data-edition="tr"] { --glow: #503439; --tint: #2b1b20; }
+.edition-gallery .eg-item[data-edition="es"] { --glow: #51432f; --tint: #2b2319; }
+
+.edition-gallery .eg-item,
+.edition-gallery .eg-item::before {
+  background:
+    radial-gradient(ellipse 48% 74% at 50% 40%, var(--glow), transparent),
+    linear-gradient(105deg, var(--tint), var(--eg-frame) 120%);
+}
+
+.edition-gallery .eg-visual { display: grid; place-items: center; padding: 2rem 1rem 1.5rem; }
+.edition-gallery .eg-cover { position: relative; inline-size: 188px; }
+
+.edition-gallery .eg-cover-link {
+  display: block;
+  border-radius: 2px 4px 4px 2px;
+  background: #17181d;
+  color: var(--eg-on-frame);
+  text-decoration: none;
+  box-shadow: 0 0 0 1px rgb(255 255 255 / 0.09), 0 28px 40px -8px rgb(0 0 0 / 0.7), 0 6px 14px rgb(0 0 0 / 0.45);
+}
+
+.edition-gallery .eg-image {
+  display: block;
+  inline-size: 100%;
+  max-inline-size: none;
+  block-size: auto;
+  aspect-ratio: 353 / 529;
+  border: 0;
+  border-radius: inherit;
+  object-fit: cover;
+}
+
+.edition-gallery .eg-caption { position: relative; z-index: 1; padding-inline: 1rem; text-align: center; } /* above the cover's shadow */
+
+.edition-gallery .eg-title {
+  color: var(--eg-on-frame);
+  font-size: clamp(1.0625rem, 0.75rem + 1.45cqi, 1.75rem);
+  font-weight: 650;
+  line-height: 2.25rem;
+  letter-spacing: -0.01em;
+}
+
+.edition-gallery .eg-author { color: var(--eg-on-frame-soft); font-size: 1.0625rem; line-height: 1.5rem; }
+
+.edition-gallery .eg-band {
+  display: grid;
+  align-content: start;
+  gap: 0.75rem;
+  padding: 1.25rem 1rem;
+}
+
+.edition-gallery .eg-facts { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.5rem 1.75rem; }
+.edition-gallery .eg-fact dt { color: var(--eg-on-frame-soft); font-size: 0.875rem; font-weight: 400; line-height: 1.25rem; }
+.edition-gallery .eg-fact dd { color: var(--eg-on-frame); font-variant-numeric: tabular-nums; line-height: 1.5rem; white-space: nowrap; }
+
+.edition-gallery .eg-shops-label { color: var(--eg-on-frame-soft); font-size: 0.875rem; line-height: 1.25rem; text-align: center; }
+.edition-gallery .eg-stores { display: flex; flex-wrap: wrap; justify-content: center; column-gap: 1.5rem; }
+
+.edition-gallery .eg-store {
+  display: inline-flex;
+  align-items: center;
+  min-block-size: 44px;
+  color: var(--eg-on-frame);
+  font-weight: 600;
+  text-decoration: underline;
+  text-decoration-color: var(--eg-bronze);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.35em;
+  white-space: nowrap;
+}
+
+.edition-gallery .eg-store:hover { color: var(--eg-bronze); text-decoration-thickness: 2px; }
+
+.edition-gallery :is(a, button):focus-visible { outline: 3px solid var(--eg-accent); outline-offset: 2px; }
+.edition-gallery .eg-body :is(a, button):focus-visible { outline-color: var(--eg-on-frame); }
+
+.edition-gallery .eg-sr {
+  position: absolute;
+  inline-size: 1px;
+  block-size: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+/* Built by the script; shown only once it is ready, and never in print. */
+.edition-gallery :is(.eg-controls, .eg-pick) { display: none; }
+
+@container edition-gallery (min-width: 22.5rem) {
+  .edition-gallery .eg-body { --eg-cover: 172px; --eg-top: 2rem; }
+}
+
+@container edition-gallery (min-width: 24rem) {
+  .edition-gallery .eg-body { --eg-band: 15.75rem; }
+}
+
+@container edition-gallery (min-width: 44rem) {
+  .edition-gallery .eg-body { --eg-cover: 228px; --eg-top: 2.25rem; --eg-band: 10.25rem; }
+}
+
+@container edition-gallery (min-width: 72rem) {
+  .edition-gallery .eg-body { --eg-cover: 268px; --eg-band: 6.25rem; }
+}
+
+@media print {
+  .edition-gallery .eg-body { --eg-frame: none; --eg-on-frame: #111315; --eg-on-frame-soft: #434952; }
+  .edition-gallery .eg-item { background: none; break-inside: avoid; }
+}
+
+/* ---------- The gallery: only while data-eg-state="ready" ---------- */
+
+@media screen {
+  /* Until the script has run, keep the finished height free so the page never jumps. If the script
+     never arrives, the animation ends after 2.5 s and the full list appears. !important keeps a
+     site-wide "animation: none" reset from leaving the list hidden. */
+  @media (scripting: enabled) {
+    .edition-gallery:not([data-eg-state]) .eg-list {
+      block-size: calc(var(--eg-stage) + var(--eg-caption) + var(--eg-progress) + var(--eg-band));
+      overflow: hidden;
+      visibility: hidden;
+      animation: edition-gallery-release 1ms linear 2.5s forwards !important;
+    }
+  }
+
+  .edition-gallery[data-eg-state="ready"] .eg-body {
+    position: relative;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows:
+      var(--eg-stage) minmax(var(--eg-caption), auto) minmax(var(--eg-progress), auto) minmax(var(--eg-band), auto);
+    isolation: isolate;
+  }
+
+  /* The three items lie on top of each other; only the covers and the open edition take the pointer. */
+  .edition-gallery[data-eg-state="ready"] :is(.eg-list, .eg-item) {
+    display: grid;
+    grid-area: 1 / 1 / -1 / -1;
+    grid-template-columns: subgrid;
+    grid-template-rows: subgrid;
+    background: none;
+  }
+
+  .edition-gallery[data-eg-state="ready"] .eg-item { pointer-events: none; }
+
+  .edition-gallery[data-eg-state="ready"] .eg-item::before {
+    content: "";
+    grid-area: 1 / 1 / 4 / -1;
+    opacity: 0;
+    transition: opacity var(--eg-speed) linear;
+  }
+
+  .edition-gallery[data-eg-state="ready"] [data-eg-pos="current"]::before { opacity: 1; }
+
+  .edition-gallery[data-eg-state="ready"] .eg-visual {
+    position: relative;
+    grid-area: 1 / 1;
+    padding: 0;
+    overflow-x: clip; /* sideways only, so the shadows can fall below the books */
+    pointer-events: auto;
+    touch-action: pan-y pinch-zoom;
+    cursor: grab;
+    -webkit-user-select: none;
+    user-select: none;
+  }
+
+  /* All covers share one box and one vanishing point, the middle of the stage. */
+  .edition-gallery[data-eg-state="ready"] .eg-cover {
+    /* How far out the side books sit: tucked behind the front one, clear of the arrows when there
+       is room, and always showing enough of themselves to be tapped. */
+    --side: clamp(var(--eg-cover) * 0.16 + 48px, 50cqi - 56px - var(--eg-cover) * 0.34, var(--eg-cover) * 0.68);
+    --thick: calc(var(--eg-cover) * 0.08);
+    --x: 0px;
+    --y: 0px;
+    --z: 0px;
+    --turn: 0deg;
+    --size: 1;
+    position: absolute;
+    inline-size: var(--eg-cover);
+    inset-block-start: var(--eg-top);
+    inset-inline-start: calc(50% - var(--eg-cover) / 2);
+    z-index: 3;
+    transform:
+      perspective(1100px)
+      translateX(calc(var(--x) + var(--eg-drag, 0px)))
+      translateY(var(--y))
+      translateZ(var(--z))
+      rotateY(var(--turn))
+      scale(var(--size));
+    transform-style: preserve-3d;
+    transition: transform var(--eg-speed) cubic-bezier(0.25, 0.7, 0.3, 1);
+  }
+
+  .edition-gallery[data-eg-state="ready"] :is([data-eg-pos="prev"], [data-eg-pos="next"]) .eg-cover {
+    --z: -80px;
+    --size: 0.92;
+    z-index: 1;
+  }
+
+  .edition-gallery[data-eg-state="ready"] [data-eg-pos="prev"] .eg-cover { --x: calc(var(--side) * -1); --turn: 42deg; }
+  .edition-gallery[data-eg-state="ready"] [data-eg-pos="next"] .eg-cover { --x: var(--side); --turn: -42deg; }
+  .edition-gallery[data-eg-state="ready"] [data-eg-pos="far"] .eg-cover { --z: -260px; --size: 0.8; z-index: 0; visibility: hidden; }
+
+  /* Real thickness: plain spine on the left, page block on the right. No lettering, no artwork. */
+  .edition-gallery[data-eg-state="ready"] .eg-cover::before,
+  .edition-gallery[data-eg-state="ready"] .eg-cover::after {
+    content: "";
+    position: absolute;
+    inset-block: 1px;
+    inline-size: var(--thick);
+    transition: transform var(--eg-speed) cubic-bezier(0.25, 0.7, 0.3, 1);
+  }
+
+  .edition-gallery[data-eg-state="ready"] .eg-cover::before {
+    right: 100%;
+    background: linear-gradient(90deg, #0c0d11, #33353d 70%, #1c1d23);
+    transform: rotateY(-90deg);
+    transform-origin: right;
+  }
+
+  .edition-gallery[data-eg-state="ready"] .eg-cover::after {
+    left: 100%;
+    inset-block: 4px;
+    background: linear-gradient(90deg, #8d8577, #ddd6c8 35%, #b9b1a2);
+    transform: rotateY(90deg);
+    transform-origin: left;
+  }
+
+  /* The front book stands upright; only its page block turns a little towards the reader. */
+  .edition-gallery[data-eg-state="ready"] [data-eg-pos="current"] .eg-cover::after { transform: rotateY(64deg); }
+
+  .edition-gallery[data-eg-state="ready"] .eg-image { transition: filter var(--eg-speed) linear; }
+  .edition-gallery[data-eg-state="ready"] .eg-item:not([data-eg-pos="current"]) .eg-image { filter: brightness(0.6); }
+
+  .edition-gallery[data-eg-state="ready"] .eg-pick:not([hidden]) {
+    position: absolute;
+    inset: 0;
+    display: block;
+    min-inline-size: 0;
+    margin: 0;
+    padding: 0;
+    border: 0;
+    border-radius: 0;
+    background: none;
+    appearance: none;
+    cursor: pointer;
+    touch-action: inherit;
+    transform: translateZ(1px);
+  }
+
+  @media (hover: hover) {
+    .edition-gallery[data-eg-state="ready"] [data-eg-pos="current"] .eg-cover:hover { --y: -5px; --z: 20px; }
+    .edition-gallery[data-eg-state="ready"] :is([data-eg-pos="prev"], [data-eg-pos="next"]) .eg-cover:hover { --z: -35px; }
+    .edition-gallery[data-eg-state="ready"] .eg-item:not([data-eg-pos="current"]) .eg-cover:hover .eg-image { filter: brightness(0.95); }
+  }
+
+  .edition-gallery[data-eg-state="ready"] :is([data-eg-pos="prev"], [data-eg-pos="next"]) .eg-cover:focus-within { --z: -35px; }
+  .edition-gallery[data-eg-state="ready"] .eg-item:not([data-eg-pos="current"]) .eg-cover:focus-within .eg-image { filter: brightness(0.95); }
+
+  .edition-gallery[data-eg-state="ready"][data-eg-dragging] .eg-visual { cursor: grabbing; }
+  .edition-gallery[data-eg-state="ready"][data-eg-dragging] .eg-cover { transition: none; }
+
+  .edition-gallery[data-eg-state="ready"] :is(.eg-caption, .eg-band) { z-index: 4; pointer-events: auto; }
+  .edition-gallery[data-eg-state="ready"] .eg-caption { grid-area: 2 / 1; }
+  .edition-gallery[data-eg-state="ready"] .eg-band { grid-area: 4 / 1; border-block-start: 1px solid var(--eg-line); }
+
+  .edition-gallery[data-eg-state="ready"] .eg-item:not([data-eg-pos="current"]) :is(.eg-caption, .eg-band) {
+    visibility: hidden;
+    pointer-events: none;
+  }
+
+  .edition-gallery[data-eg-state="ready"] .eg-controls {
+    display: grid;
+    grid-area: 1 / 1 / 4 / -1;
+    grid-template-rows: subgrid;
+    position: relative;
+    z-index: 5;
+    pointer-events: none;
+  }
+
+  .edition-gallery[data-eg-state="ready"] .eg-step {
+    --step: 44px;
+    position: absolute;
+    inset-block-start: calc(var(--eg-top) + var(--eg-cover) * 529 / 353 / 2 - var(--step) / 2);
+    inset-inline-start: clamp(6px, 2.4cqi, 44px);
+    display: grid;
+    place-items: center;
+    inline-size: var(--step);
+    block-size: var(--step);
+    margin: 0;
+    padding: 0;
+    border: 1px solid var(--eg-bronze);
+    border-radius: 50%;
+    background: #12161c;
+    color: var(--eg-on-frame);
+    appearance: none;
+    cursor: pointer;
+    pointer-events: auto;
+    transition: background-color var(--eg-speed) linear, color var(--eg-speed) linear;
+  }
+
+  .edition-gallery[data-eg-state="ready"] .eg-step:last-of-type { inset-inline: auto clamp(6px, 2.4cqi, 44px); }
+  .edition-gallery[data-eg-state="ready"] .eg-step:hover { background: var(--eg-bronze); color: #0f1318; }
+  .edition-gallery[data-eg-state="ready"] .eg-step svg { inline-size: 22px; block-size: 22px; fill: none; stroke: currentcolor; stroke-width: 1.75; }
+
+  .edition-gallery[data-eg-state="ready"] .eg-progress {
+    grid-area: 3 / 1;
+    display: grid;
+    align-content: start;
+    justify-items: center;
+    gap: 0.375rem;
+    padding-block-start: 0.625rem;
+    color: var(--eg-on-frame);
+    font-size: 0.875rem;
+    font-variant-numeric: tabular-nums;
+    line-height: 1.25rem;
+  }
+
+  .edition-gallery[data-eg-state="ready"] .eg-track {
+    inline-size: 180px;
+    block-size: 3px;
+    border-radius: 2px;
+    overflow: hidden;
+    background: rgb(243 245 247 / 0.22);
+  }
+
+  .edition-gallery[data-eg-state="ready"] .eg-track::before {
+    content: "";
+    display: block;
+    inline-size: calc(100% / var(--eg-total));
+    block-size: 100%;
+    background: var(--eg-bronze);
+    transform: translateX(calc(100% * var(--eg-index)));
+    transition: transform var(--eg-speed) cubic-bezier(0.25, 0.7, 0.3, 1);
+  }
+
+  /* Narrow band: facts in columns, shops in two even columns. */
+  .edition-gallery[data-eg-state="ready"] .eg-facts { display: grid; grid-template-columns: repeat(2, minmax(max-content, 1fr)); gap: 0.5rem 1rem; }
+  .edition-gallery[data-eg-state="ready"] .eg-fact dd { font-size: 0.9375rem; }
+  .edition-gallery[data-eg-state="ready"] .eg-shops-label { text-align: start; }
+  .edition-gallery[data-eg-state="ready"] .eg-stores { display: grid; grid-template-columns: repeat(2, minmax(max-content, 1fr)); column-gap: 1rem; }
+
+  @container edition-gallery (min-width: 24rem) {
+    .edition-gallery[data-eg-state="ready"] .eg-facts { display: flex; justify-content: flex-start; column-gap: 1.25rem; }
+  }
+
+  @container edition-gallery (min-width: 44rem) {
+    .edition-gallery[data-eg-state="ready"] .eg-step { --step: 48px; }
+    .edition-gallery[data-eg-state="ready"] .eg-facts { justify-content: center; column-gap: 3rem; }
+    .edition-gallery[data-eg-state="ready"] .eg-fact dd { font-size: 1rem; }
+    .edition-gallery[data-eg-state="ready"] .eg-shops-label { text-align: center; }
+    .edition-gallery[data-eg-state="ready"] .eg-stores { display: flex; column-gap: 1.75rem; }
+  }
+
+  /* Wide band: one line. */
+  @container edition-gallery (min-width: 72rem) {
+    .edition-gallery[data-eg-state="ready"] .eg-band {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0 var(--eg-gutter, clamp(1rem, 4cqi, 4rem));
+    }
+
+    .edition-gallery[data-eg-state="ready"] .eg-facts { flex-wrap: nowrap; column-gap: 2.5rem; }
+    .edition-gallery[data-eg-state="ready"] .eg-fact dd { line-height: 44px; }
+    .edition-gallery[data-eg-state="ready"] .eg-shops-label { text-align: start; }
+    .edition-gallery[data-eg-state="ready"] .eg-stores { flex-wrap: nowrap; }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .edition-gallery[data-eg-state="ready"] :is(.eg-cover, .eg-image, .eg-step),
+    .edition-gallery[data-eg-state="ready"] :is(.eg-item, .eg-cover, .eg-track)::before,
+    .edition-gallery[data-eg-state="ready"] .eg-cover::after { transition: none; }
+  }
+}
+
+@keyframes edition-gallery-release {
+  to { block-size: auto; overflow: visible; visibility: visible; }
+}
+
+/* Portfolio integration: retain the approved central author alignment. */
+.edition-gallery .eg-author {max-width:none; margin-inline:auto; text-align:center;}

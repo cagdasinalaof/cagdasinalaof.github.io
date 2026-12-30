@@ -1,0 +1,18 @@
+{
+  "heading": "Kitaplar",
+  "intro": "Bir kitap, üç dilde ayrı baskı.",
+  "languages": {"tr": "Türkçe", "en": "İngilizce", "es": "İspanyolca"},
+  "author": "Yazar",
+  "language": "Dil",
+  "stores": "Mağaza sayfaları",
+  "official_site": "Kitabın resmî sitesi",
+  "author_catalogue": "Google Play yazar sayfası",
+  "cover_alt": "{title} ön kapağı",
+  "cover_link": "{title}: Kobo sayfasını aç",
+  "store_suffix": "{title}, {language}",
+  "controls": "Baskı seç",
+  "previous": "Önceki baskı",
+  "next": "Sonraki baskı",
+  "pick": "Göster: {title}, {language}",
+  "status": "Baskı {current} / {total}: {title}, {language}"
+}

@@ -1,0 +1,214 @@
+{
+  "meta": {
+    "title": "Çağdaş İNAL — Güvenden önce kanıt",
+    "description": "Bağımsız araştırmacı, yazılım geliştirici ve yazar. Yapay zekâ değerlendirmesi, savunma amaçlı kaynak kod incelemesi ve yeniden üretilebilir kanıt üzerine açık kaynak araçlar ve araştırmalar.",
+    "og_alt": "Çağdaş İNAL — Güvenden önce kanıt. Bağımsız araştırma ve açık kaynak mühendisliği."
+  },
+  "ui": {
+    "skip": "Ana içeriğe geç",
+    "menu": "Menü",
+    "nav_label": "Ana gezinme",
+    "languages": "Diller",
+    "home": "Çağdaş İNAL, ana sayfa",
+    "motion": "Küre hareketi"
+  },
+  "nav": {
+    "projects": "Projeler",
+    "research": "Araştırma",
+    "publications": "Yayınlar",
+    "practice": "Uygulama",
+    "discovery": "Keşif"
+  },
+  "hero": {
+    "eyebrow": "BAĞIMSIZ ARAŞTIRMA VE AÇIK KAYNAK MÜHENDİSLİĞİ",
+    "tagline": "Güvenden önce kanıt.",
+    "thesis": "Bağımsız araştırmacı, yazılım geliştirici ve yazarım. Bağımsız kanıtı modelin kendine güveninin önüne koyan araştırma yazılımları ve savunma amaçlı araçlar geliştiriyorum. Her birinin neyi göstermediğini de açıkça yazıyorum.",
+    "caption": "ŞEKİL 01 — KÜRESEL ŞEHİR DİZİNİ · COĞRAFİ GÖSTERİM, CANLI VERİ DEĞİL",
+    "alt": "İzmir, İstanbul, Seul, Londra, Paris ve Singapur işaretli etkileşimli dünya.",
+    "globe_locale": "tr"
+  },
+  "links": {
+    "orcid": "ORCID",
+    "github": "GitHub",
+    "author": "Yazar sitesi",
+    "linkedin": "LinkedIn",
+    "site": "Proje sitesi",
+    "demo": "Canlı prototip",
+    "source": "Kaynak kod",
+    "release": "Sürüm v{version}",
+    "kobo": "Kobo’da görüntüle",
+    "book_site": "Kitap sitesi",
+    "visit": "Siteye git"
+  },
+  "projects": {
+    "title": "Öne çıkan projeler",
+    "intro": "Her kayıtta yazılımın ne yaptığı, hangi kanıtın yayımlandığı ve neyin iddia edilmediği yazıyor.",
+    "does": "Ne yapıyor",
+    "evidence": "Yayımlanan kanıt",
+    "origin": "Köken",
+    "limits": "İddia edilmeyen",
+    "items": {
+      "bvl": {
+        "status": "Erken aşama prototip",
+        "does": "Kurgusal kütüphane katalog kayıtlarında model yanıtlarını, bağımsız ve deterministik bir kuralın belirlediği referans etiketlerle karşılaştırıyor.",
+        "evidence": "Herkese açık prototip ve kaynak kodu. Modellerin aynı yanıtı verip yine de birlikte yanılabildiğini gösteriyor.",
+        "limits": "Doğrulanmış bir kıyaslama testi değil. Katalog kayıtları kurgusal."
+      },
+      "dsa": {
+        "status": "v0.4.1, testleri yayımlandı",
+        "does": "İnceleme yetkiniz olan kaynak kodu yerelde ve salt okunur olarak, yalnızca Python standart kütüphanesiyle inceliyor. İşaretlediği bulguları maskeliyor, söz dizimini denetliyor, bağımlılıkları listeliyor ve deterministik kanıt paketleri üretiyor.",
+        "evidence": "Yayımlanan v0.4.1 platform matrisinde 90 regresyon testi. Intel macOS ve Windows test edilmedi.",
+        "limits": "Sızma testi ya da güvenlik sertifikası değil."
+      },
+      "lrc": {
+        "status": "v0.1.1, erken önizleme",
+        "does": "Zaten güvendiğiniz yerel kontrolleri çalıştırıyor, hazırladığınız klasörü ZIP olarak paketliyor ve sonucu SHA-256 ile doğruluyor. Önceliği çevrimdışı çalışmak; Python 3.10 veya üstünü istiyor.",
+        "evidence": "Yayımlanan v0.1.1 testleri Linux ve Windows’ta geçti; Windows’ta yalnızca POSIX’e özgü bir test atlandı. macOS test edilmedi.",
+        "limits": "CI’ı tamamlıyor, yerini almıyor. Sürümleri imzalamıyor."
+      },
+      "dof": {
+        "status": "Uyarlama",
+        "does": "Fotoğrafta alan derinliğini gösteren, TypeScript ile yazılmış etkileşimli bir görselleştirici.",
+        "evidence": "Jack Herrington’ın MIT lisanslı projesinin Türkçe uyarlaması ve genişletilmiş hâli. Özgün atıf korunuyor.",
+        "limits": "Tamamen özgün bir yazılım değil. Jack Herrington’ın çalışması üzerine kurulu."
+      }
+    }
+  },
+  "repos": {
+    "title": "Herkese açık tüm depolar",
+    "intro": "Bu liste, herkese açık GitHub üstverisinin doğrulanmış bir anlık görüntüsünden üretiliyor. Yukarıdaki proje açıklamaları ayrı hazırlanıyor ve bu listeyle birlikte değişmiyor.",
+    "bio": "GitHub’daki profil metni",
+    "untranslated": "GitHub’daki İngilizce metin, çevrilmedi",
+    "none": "Açıklama yayımlanmamış",
+    "archived": "Arşivlendi",
+    "fork": "Çatal",
+    "updated": "Güncelleme: {date}",
+    "listed": "Herkese açık GitHub profilinde öne çıkarılmış. Hazırlanmış özeti henüz yok.",
+    "notes": {
+      "bibliographic-verification-lab": "Kurgusal kütüphane katalog kayıtlarını doğrulamaya yönelik araştırma prototipi.",
+      "cagdasinalaof": "Herkese açık GitHub profil sayfası.",
+      "cagdasinalaof.github.io": "Bu sitenin kaynağı.",
+      "defensive-source-audit": "Python standart kütüphanesiyle yerel ve salt okunur kaynak kod incelemesi.",
+      "depth-of-field": "MIT lisanslı bir projeden uyarlanan fotoğrafik alan derinliği görselleştiricisi.",
+      "local-release-check": "Yerel sürüm kontrolleri, paketleme ve SHA-256 doğrulaması."
+    }
+  },
+  "research": {
+    "title": "Araştırma programı",
+    "name": "İnsan ile Yapay Zekâ Arasında Dinamik Karar Yetkisi",
+    "lead": "Bir sistemin yanıtı ne zaman kabul edilebilir, ne zaman önce birinin kontrol etmesi gerekir? Program iki şeyi birbirinden ayırıyor: yanıtın doğru olma olasılığı ve sistemin o yanıta göre hareket etme yetkisi.",
+    "questions": [
+      [
+        "Model uyuşması ve ortak hata",
+        "Modellerin aynı yanıtı vermesi doğruluk sanılabilir mi?"
+      ],
+      [
+        "Bağımsız doğrulama",
+        "Ayrı bir kanıt kontrolü, modellerin paylaştığı hataları ortaya çıkarıyor mu?"
+      ],
+      [
+        "Belirsizlik ve çekimser kalma",
+        "Bir karar ne zaman kabul edilmek yerine gözden geçirilmeli?"
+      ],
+      [
+        "İnsan–yapay zekâ iş birliği",
+        "Birbirini tamamlayan inceleme sorumlu biçimde nasıl değerlendirilebilir?"
+      ]
+    ],
+    "stage_title": "Şu anki aşama",
+    "stage": "Bugünkü çalışma, kurgusal kayıtlar üzerinde erken bir prototip. Kanıt ile yetki arasındaki ayrım bir öneri, kanıtlanmış bir sonuç değil. İnsan katılımcılı çalışmalar ileride mümkün olabilir; bunun için bağımsız etik inceleme ve bilgilendirilmiş onam gerekir. Burada bildirilen bir insan çalışması yok."
+  },
+  "publications": {
+    "title": "Yayınlar",
+    "papers": "Çalışma makaleleri",
+    "papers_note": "SSRN’de herkese açık olarak listeleniyor. Bunlar çalışma makalesi; hakemli dergi makalesi değil.",
+    "paper_meta": "SSRN çalışma makalesi, {year}",
+    "synced": "Herkese açık GitHub profilinden eklendi. Hazırlanmış özeti henüz yok.",
+    "items": {
+      "7089919": "Dayandığı bilgi manipüle edilmiş olabilecekken analizin nasıl güvenilir kalabileceğine dair kavramsal bir çerçeve.",
+      "7200358": "Kaynakların bütünlüğünü korumanın yalnızca sürecin sonuna değil, analiz sürecinin tamamına ait olduğunu savunuyor.",
+      "7210139": "Belirsizliğin yüksek olduğu olaylarda kurumların bilgiyi nasıl yorumladığını ve nasıl karar verdiğini ele alan kavramsal bir çalışma."
+    },
+    "books": "Kitaplar",
+    "books_note": "Türkçe, İngilizce ve İspanyolca baskıları yayımlandı.",
+    "editions": {
+      "tr": "Türkçe baskı",
+      "en": "İngilizce baskı",
+      "es": "İspanyolca baskı"
+    }
+  },
+  "practice": {
+    "title": "Uygulama",
+    "skills": "Teknik çalışma alanları",
+    "skills_items": [
+      [
+        "Diller",
+        "Python, TypeScript ve SQL"
+      ],
+      [
+        "Araştırma mühendisliği",
+        "Yeniden üretilebilir test durumları, açık referans etiketleri ve hata analizi"
+      ],
+      [
+        "Veri",
+        "İstatistik ve veri bilimi"
+      ],
+      [
+        "Güvenlik",
+        "Yetki verilmiş içerik üzerinde, sınırları belli, yerel ve savunma amaçlı çalışma"
+      ]
+    ],
+    "labels": "İddialar nasıl etiketleniyor",
+    "labels_items": [
+      [
+        "Gözlenen kanıt",
+        "Çalıştırılmış, kaydedilmiş ve kapsamı belirtilmiş sonuç."
+      ],
+      [
+        "Çalışan prototip",
+        "Deneyebileceğiniz yazılım. Genel geçerlilik iddiası yok."
+      ],
+      [
+        "Önerilen araştırma",
+        "Henüz sınanmamış bir soru ya da tasarım."
+      ]
+    ],
+    "ecosystem": "Diğer yazılım projeleri",
+    "ecosystem_note": "Yukarıdaki açık kaynak depolardan ayrı projeler. Her birinin kendi sitesi var.",
+    "ecosystem_items": {
+      "chronolife": [
+        "Geliştiriliyor",
+        "Sağlık ve yaşam tarzı yazılımı."
+      ],
+      "eventica": [
+        "Geliştirme sürüyor",
+        "Etkinlik yönetimi yazılımı."
+      ],
+      "ekinseyir": [
+        "Platform prototipi",
+        "Tarımsal alım ve tedarik zinciri platformu."
+      ]
+    }
+  },
+  "discovery": {
+    "title": "Keşif",
+    "intro": "Tarayıcı botlar, ajanlar ve dil modelleri için sade dosyalar. Yalnızca herkese açık belgeleri içeriyor.",
+    "items": {
+      "llms": "Dil modelleri için herkese açık proje rehberi",
+      "ard": "Agentic Resource Discovery kataloğu",
+      "catalog": "Yapay zekâ kataloğu",
+      "robots": "Tarama kuralları ve site haritası listesi",
+      "sitemap": "Bu sitenin beş dildeki adresleri",
+      "skill_lrc": "Local Release Check için salt okunur rehber",
+      "skill_bvl": "Bibliographic Verification Lab için salt okunur rehber",
+      "llms_lrc": "Dil modelleri için Local Release Check rehberi"
+    }
+  },
+  "footer": {
+    "role": "Bağımsız araştırmacı, yazılım geliştirici ve yazar.",
+    "provenance": "Kaynak bilgisi",
+    "source": "Kaynak profil",
+    "snapshot": "Son doğrulanmış anlık görüntü",
+    "privacy": "Bu sayfa açılırken çerez, analitik ya da üçüncü taraf isteği yok."
+  }
+}

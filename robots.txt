@@ -3,3 +3,4 @@ Allow: /
 Sitemap: https://cagdasinalaof.github.io/local-release-check/sitemap.xml
 Agentmap: https://cagdasinalaof.github.io/.well-known/ard.json
 Sitemap: https://cagdasinalaof.github.io/bibliographic-verification-lab/sitemap.xml
+Sitemap: https://cagdasinalaof.github.io/sitemap.xml

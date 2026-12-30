@@ -1,0 +1,214 @@
+{
+  "meta": {
+    "title": "Çağdaş İNAL — La evidencia antes que la confianza",
+    "description": "Investigador independiente, desarrollador de software y autor. Herramientas de código abierto e investigación sobre evaluación de IA, revisión defensiva de código y evidencia reproducible.",
+    "og_alt": "Çağdaş İNAL — La evidencia antes que la confianza. Investigación independiente e ingeniería de código abierto."
+  },
+  "ui": {
+    "skip": "Ir al contenido principal",
+    "menu": "Menú",
+    "nav_label": "Navegación principal",
+    "languages": "Idiomas",
+    "home": "Çağdaş İNAL, inicio",
+    "motion": "Movimiento del globo"
+  },
+  "nav": {
+    "projects": "Proyectos",
+    "research": "Investigación",
+    "publications": "Publicaciones",
+    "practice": "Práctica",
+    "discovery": "Descubrimiento"
+  },
+  "hero": {
+    "eyebrow": "INVESTIGACIÓN INDEPENDIENTE E INGENIERÍA DE CÓDIGO ABIERTO",
+    "tagline": "La evidencia antes que la confianza.",
+    "thesis": "Soy investigador independiente, desarrollador de software y autor. Creo software de investigación y herramientas defensivas que anteponen la evidencia independiente a la confianza del modelo, y dejo por escrito lo que cada una no demuestra.",
+    "caption": "FIG. 01 — ÍNDICE GLOBAL DE CIUDADES · ILUSTRACIÓN GEOGRÁFICA, NO DATOS EN DIRECTO",
+    "alt": "Globo interactivo con marcadores de İzmir, İstanbul, Seúl, Londres, París y Singapur.",
+    "globe_locale": "es"
+  },
+  "links": {
+    "orcid": "ORCID",
+    "github": "GitHub",
+    "author": "Sitio del autor",
+    "linkedin": "LinkedIn",
+    "site": "Sitio del proyecto",
+    "demo": "Prototipo en línea",
+    "source": "Código fuente",
+    "release": "Versión v{version}",
+    "kobo": "Ver en Kobo",
+    "book_site": "Sitio del libro",
+    "visit": "Visitar el sitio"
+  },
+  "projects": {
+    "title": "Proyectos destacados",
+    "intro": "Cada ficha indica qué hace el software, qué evidencia se ha publicado y qué no se afirma.",
+    "does": "Qué hace",
+    "evidence": "Evidencia publicada",
+    "origin": "Origen",
+    "limits": "No se afirma",
+    "items": {
+      "bvl": {
+        "status": "Prototipo inicial",
+        "does": "Compara las respuestas de los modelos sobre registros ficticios de catálogo de biblioteca con etiquetas de referencia fijadas por una regla independiente y determinista.",
+        "evidence": "Un prototipo público y su código fuente. Muestran cómo los modelos pueden coincidir y aun así equivocarse juntos.",
+        "limits": "No es una prueba de referencia validada. Los registros del catálogo son ficticios."
+      },
+      "dsa": {
+        "status": "v0.4.1, pruebas publicadas",
+        "does": "Revisa en local y en modo de solo lectura el código fuente que usted está autorizado a inspeccionar, solo con la biblioteca estándar de Python. Oculta los datos sensibles de lo que señala, comprueba la sintaxis, enumera las dependencias y genera paquetes de evidencia deterministas.",
+        "evidence": "90 pruebas de regresión en la matriz de plataformas publicada para v0.4.1. No se ha probado en macOS con Intel ni en Windows.",
+        "limits": "No es una prueba de penetración ni una certificación de seguridad."
+      },
+      "lrc": {
+        "status": "v0.1.1, versión preliminar",
+        "does": "Ejecuta comprobaciones locales en las que usted ya confía, empaqueta en ZIP un directorio preparado y verifica el resultado con SHA-256. Pensado para trabajar sin conexión; requiere Python 3.10 o posterior.",
+        "evidence": "Las pruebas publicadas de v0.1.1 se superan en Linux y Windows; en Windows se omite una prueba exclusiva de POSIX. No se ha probado en macOS.",
+        "limits": "Complementa la integración continua, no la sustituye. No firma las versiones."
+      },
+      "dof": {
+        "status": "Adaptación",
+        "does": "Visualizador interactivo de la profundidad de campo en fotografía, escrito en TypeScript.",
+        "evidence": "Adaptación al turco y ampliación del proyecto de Jack Herrington, con licencia MIT. Se conserva la atribución original.",
+        "limits": "No es software totalmente original. Se basa en el trabajo de Jack Herrington."
+      }
+    }
+  },
+  "repos": {
+    "title": "Todos los repositorios públicos",
+    "intro": "Lista generada a partir de una instantánea validada de los metadatos públicos de GitHub. Las descripciones de los proyectos de arriba se preparan aparte y no cambian con ella.",
+    "bio": "Texto del perfil en GitHub",
+    "untranslated": "Texto en inglés de GitHub, sin traducir",
+    "none": "Sin descripción publicada",
+    "archived": "Archivado",
+    "fork": "Bifurcación",
+    "updated": "Actualizado: {date}",
+    "listed": "Destacado en el perfil público de GitHub. Aún sin resumen propio.",
+    "notes": {
+      "bibliographic-verification-lab": "Prototipo de investigación para verificar registros ficticios de catálogo de biblioteca.",
+      "cagdasinalaof": "Página pública del perfil de GitHub.",
+      "cagdasinalaof.github.io": "Código fuente de este sitio web.",
+      "defensive-source-audit": "Revisión de código local y de solo lectura con la biblioteca estándar de Python.",
+      "depth-of-field": "Visualizador de profundidad de campo fotográfica, adaptado de un proyecto con licencia MIT.",
+      "local-release-check": "Comprobaciones locales de versiones, empaquetado y verificación SHA-256."
+    }
+  },
+  "research": {
+    "title": "Programa de investigación",
+    "name": "Autoridad de decisión dinámica entre las personas y la inteligencia artificial",
+    "lead": "¿Cuándo se puede aceptar la respuesta de un sistema y cuándo debería comprobarla antes alguien? El programa separa dos cosas: la probabilidad de que una respuesta sea correcta y la autoridad del sistema para actuar en consecuencia.",
+    "questions": [
+      [
+        "Acuerdo entre modelos y error conjunto",
+        "¿Puede confundirse el acuerdo entre modelos con el acierto?"
+      ],
+      [
+        "Verificación independiente",
+        "¿Una comprobación aparte de la evidencia revela errores que los modelos comparten?"
+      ],
+      [
+        "Incertidumbre y abstención",
+        "¿Cuándo conviene revisar una decisión en lugar de aceptarla?"
+      ],
+      [
+        "Colaboración entre personas e IA",
+        "¿Cómo evaluar de forma responsable una revisión complementaria?"
+      ]
+    ],
+    "stage_title": "Etapa actual",
+    "stage": "El trabajo actual es un prototipo inicial con registros ficticios. La distinción entre evidencia y autoridad es una propuesta, no un resultado establecido. Los estudios con participantes humanos son una posible etapa posterior y exigirían una revisión ética independiente y consentimiento informado. Aquí no se presenta ningún estudio con personas."
+  },
+  "publications": {
+    "title": "Publicaciones",
+    "papers": "Documentos de trabajo",
+    "papers_note": "Disponibles públicamente en SSRN. Son documentos de trabajo, no artículos de revista revisados por pares.",
+    "paper_meta": "Documento de trabajo en SSRN, {year}",
+    "synced": "Añadido desde el perfil público de GitHub. Aún sin resumen propio.",
+    "items": {
+      "7089919": "Una explicación conceptual de cómo el análisis puede seguir siendo fiable cuando la información de la que depende puede haber sido manipulada.",
+      "7200358": "Sostiene que proteger la integridad de las fuentes corresponde a todo el proceso analítico, no solo a su final.",
+      "7210139": "Un estudio conceptual sobre cómo las organizaciones interpretan la información y toman decisiones ante acontecimientos muy inciertos."
+    },
+    "books": "Libros",
+    "books_note": "Publicado en ediciones en turco, inglés y español.",
+    "editions": {
+      "tr": "Edición en turco",
+      "en": "Edición en inglés",
+      "es": "Edición en español"
+    }
+  },
+  "practice": {
+    "title": "Práctica",
+    "skills": "Práctica técnica",
+    "skills_items": [
+      [
+        "Lenguajes",
+        "Python, TypeScript y SQL"
+      ],
+      [
+        "Ingeniería de investigación",
+        "Casos de prueba reproducibles, etiquetas de referencia explícitas y análisis de errores"
+      ],
+      [
+        "Datos",
+        "Estadística y ciencia de datos"
+      ],
+      [
+        "Seguridad",
+        "Trabajo defensivo, local y acotado sobre material autorizado"
+      ]
+    ],
+    "labels": "Cómo se etiquetan las afirmaciones",
+    "labels_items": [
+      [
+        "Evidencia observada",
+        "Algo que se ejecutó y se registró, con su alcance indicado."
+      ],
+      [
+        "Prototipo funcional",
+        "Software que se puede probar, sin afirmar validez general."
+      ],
+      [
+        "Investigación propuesta",
+        "Una pregunta o un diseño que todavía no se ha puesto a prueba."
+      ]
+    ],
+    "ecosystem": "Otros proyectos de software",
+    "ecosystem_note": "Independientes de los repositorios de código abierto anteriores. Cada uno tiene su propio sitio web.",
+    "ecosystem_items": {
+      "chronolife": [
+        "En desarrollo",
+        "Software de salud y estilo de vida."
+      ],
+      "eventica": [
+        "Desarrollo en curso",
+        "Software de gestión de eventos."
+      ],
+      "ekinseyir": [
+        "Prototipo de plataforma",
+        "Plataforma de compras agrícolas y cadena de suministro."
+      ]
+    }
+  },
+  "discovery": {
+    "title": "Descubrimiento",
+    "intro": "Archivos sencillos para rastreadores, agentes y modelos de lenguaje. Solo contienen documentación pública.",
+    "items": {
+      "llms": "Guía de los proyectos públicos para modelos de lenguaje",
+      "ard": "Catálogo de Agentic Resource Discovery",
+      "catalog": "Catálogo de IA",
+      "robots": "Reglas para rastreadores y lista de mapas del sitio",
+      "sitemap": "Direcciones de este sitio en cinco idiomas",
+      "skill_lrc": "Guía de solo lectura de Local Release Check",
+      "skill_bvl": "Guía de solo lectura de Bibliographic Verification Lab",
+      "llms_lrc": "Guía de Local Release Check para modelos de lenguaje"
+    }
+  },
+  "footer": {
+    "role": "Investigador independiente, desarrollador de software y autor.",
+    "provenance": "Procedencia",
+    "source": "Perfil de origen",
+    "snapshot": "Última instantánea válida",
+    "privacy": "Al cargar esta página no hay cookies, analítica ni solicitudes a terceros."
+  }
+}

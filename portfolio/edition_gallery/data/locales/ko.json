@@ -1,0 +1,18 @@
+{
+  "heading": "도서",
+  "intro": "한 권의 책, 세 가지 언어판.",
+  "languages": {"tr": "튀르키예어", "en": "영어", "es": "스페인어"},
+  "author": "저자",
+  "language": "언어",
+  "stores": "서점 페이지",
+  "official_site": "도서 공식 사이트",
+  "author_catalogue": "Google Play 저자 페이지",
+  "cover_alt": "{title} 앞표지",
+  "cover_link": "Kobo에서 {title} 보기",
+  "store_suffix": "{title}, {language}",
+  "controls": "언어판 선택",
+  "previous": "이전 언어판",
+  "next": "다음 언어판",
+  "pick": "{title}, {language}판 보기",
+  "status": "언어판 {total}개 중 {current}번째: {title}, {language}"
+}

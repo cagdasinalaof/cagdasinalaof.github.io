@@ -12,3 +12,8 @@
 ## Discovery
 - [Agentic Resource Discovery catalogue](https://cagdasinalaof.github.io/.well-known/ard.json): read-only public documentation references.
 - [Author website](https://www.cagdasinal.com.tr/).
+## Portfolio and books
+- [Public research and software portfolio](https://cagdasinalaof.github.io/): projects, reproducible evidence, publications and the three book editions, with links to retailers.
+- [Books and publishing](https://cagdasinalaof.github.io/#books): original covers, edition identifiers and public retailer links.
+- [Sitemap](https://cagdasinalaof.github.io/sitemap.xml): five language pages.
+

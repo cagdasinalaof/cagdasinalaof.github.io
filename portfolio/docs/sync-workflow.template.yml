@@ -1,0 +1,26 @@
+# TEMPLATE. NOT ACTIVE. GitHub runs only files in .github/workflows, and this package adds none.
+# It checks and reports. It has read access only, and does not commit, push or deploy.
+# It uses Actions minutes on private repositories. The free local runner in SYNC.md does the same job.
+name: Public profile check
+on:
+  workflow_dispatch:
+  # schedule:
+  #   - cron: "17 5 * * 1"   # weekly, off the full hour
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      # Replace the placeholder with a full commit SHA that you have reviewed.
+      - uses: actions/checkout@REVIEWED_COMMIT_SHA
+        with:
+          persist-credentials: false
+      - name: Dry run
+        working-directory: portfolio   # the folder that holds sync_public.py
+        run: |
+          code=0
+          python3 sync_public.py > report.json || code=$?
+          cat report.json >> "$GITHUB_STEP_SUMMARY"
+          test "$code" -ne 2            # 0 no change, 3 change waiting, 2 rejected

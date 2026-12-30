@@ -1,0 +1,214 @@
+{
+  "meta": {
+    "title": "Çağdaş İNAL — 证据先于自信",
+    "description": "独立研究者、软件开发者、作者。围绕人工智能评估、防御性源代码审查与可复现证据，发布开源工具与研究。",
+    "og_alt": "Çağdaş İNAL — 证据先于自信。独立研究与开源工程。"
+  },
+  "ui": {
+    "skip": "跳到主要内容",
+    "menu": "菜单",
+    "nav_label": "主导航",
+    "languages": "语言",
+    "home": "Çağdaş İNAL，首页",
+    "motion": "地球动画"
+  },
+  "nav": {
+    "projects": "项目",
+    "research": "研究",
+    "publications": "出版物",
+    "practice": "实践",
+    "discovery": "发现"
+  },
+  "hero": {
+    "eyebrow": "独立研究与开源工程",
+    "tagline": "证据先于自信。",
+    "thesis": "我是独立研究者、软件开发者和作者。我开发研究软件与防御性工具，让独立证据优先于模型的自信，并写明每个工具不能说明什么。",
+    "caption": "图 01 — 全球城市索引 · 地理示意，非实时数据",
+    "alt": "标有伊兹密尔、伊斯坦布尔、首尔、伦敦、巴黎和新加坡的交互式地球。",
+    "globe_locale": "zh"
+  },
+  "links": {
+    "orcid": "ORCID",
+    "github": "GitHub",
+    "author": "作者网站",
+    "linkedin": "LinkedIn",
+    "site": "项目网站",
+    "demo": "在线原型",
+    "source": "源代码",
+    "release": "版本 v{version}",
+    "kobo": "在 Kobo 查看",
+    "book_site": "图书网站",
+    "visit": "访问网站"
+  },
+  "projects": {
+    "title": "重点项目",
+    "intro": "每一项都写明软件的用途、已公布的证据，以及不作出的声明。",
+    "does": "用途",
+    "evidence": "已公布的证据",
+    "origin": "来源",
+    "limits": "不作声明",
+    "items": {
+      "bvl": {
+        "status": "早期原型",
+        "does": "使用虚构的图书馆目录记录，将模型的回答与独立的确定性规则给出的参考标签进行比较。",
+        "evidence": "公开原型及其源代码。它们展示了多个模型如何意见一致却同时出错。",
+        "limits": "不是经过验证的基准测试。目录记录均为虚构。"
+      },
+      "dsa": {
+        "status": "v0.4.1，测试已公布",
+        "does": "仅用 Python 标准库，在本地以只读方式审查您有权检查的源代码。它会对标记的内容做脱敏处理、检查语法、列出依赖项，并生成确定性的证据包。",
+        "evidence": "在已公布的 v0.4.1 平台矩阵上有 90 项回归测试。Intel macOS 与 Windows 尚未测试。",
+        "limits": "不是渗透测试，也不是安全认证。"
+      },
+      "lrc": {
+        "status": "v0.1.1，早期预览",
+        "does": "运行您已经信任的本地检查，将准备好的目录打包为 ZIP，并用 SHA-256 验证结果。离线优先，需要 Python 3.10 或更高版本。",
+        "evidence": "已公布的 v0.1.1 测试在 Linux 和 Windows 上通过，其中一项仅适用于 POSIX 的测试在 Windows 上跳过。macOS 尚未测试。",
+        "limits": "是对 CI 的补充，而非替代。不对发布版本进行签名。"
+      },
+      "dof": {
+        "status": "改编",
+        "does": "用 TypeScript 编写的摄影景深交互式可视化工具。",
+        "evidence": "基于 Jack Herrington 的 MIT 许可项目所做的土耳其语改编与扩展，保留原作者署名。",
+        "limits": "并非完全原创的软件，它建立在 Jack Herrington 的作品之上。"
+      }
+    }
+  },
+  "repos": {
+    "title": "全部公开仓库",
+    "intro": "此列表由经过校验的 GitHub 公开元数据快照生成。上方的项目说明单独编写，不随此列表自动更改。",
+    "bio": "GitHub 个人资料原文",
+    "untranslated": "GitHub 英文原文，未翻译",
+    "none": "未发布说明",
+    "archived": "已归档",
+    "fork": "复刻",
+    "updated": "更新于 {date}",
+    "listed": "在 GitHub 公开个人资料中列为重点，尚无专门编写的摘要。",
+    "notes": {
+      "bibliographic-verification-lab": "用于核验虚构图书馆目录记录的研究原型。",
+      "cagdasinalaof": "GitHub 公开个人资料页。",
+      "cagdasinalaof.github.io": "本网站的源文件。",
+      "defensive-source-audit": "使用 Python 标准库进行本地只读源代码审查。",
+      "depth-of-field": "摄影景深可视化工具，改编自 MIT 许可项目。",
+      "local-release-check": "本地发布检查、打包与 SHA-256 验证。"
+    }
+  },
+  "research": {
+    "title": "研究计划",
+    "name": "人类与人工智能之间的动态决策权",
+    "lead": "系统的回答什么时候可以接受，什么时候应该先由人核查？本计划把两件事分开：回答正确的可能性，以及系统是否有权据此行动。",
+    "questions": [
+      [
+        "模型一致与共同错误",
+        "模型之间的一致会不会被误认为正确？"
+      ],
+      [
+        "独立验证",
+        "单独的证据核查能否发现模型共有的错误？"
+      ],
+      [
+        "不确定性与弃答",
+        "什么时候应当复核一项决定，而不是直接接受？"
+      ],
+      [
+        "人机协作",
+        "如何以负责任的方式评估互补式审查？"
+      ]
+    ],
+    "stage_title": "当前阶段",
+    "stage": "目前的工作是基于虚构记录的早期原型。证据与权限的区分是一项提议，并非已确立的结论。涉及人类参与者的研究可能是以后的阶段，需要独立伦理审查和知情同意。此处没有报告任何人类参与者研究。"
+  },
+  "publications": {
+    "title": "出版物",
+    "papers": "工作论文",
+    "papers_note": "已在 SSRN 公开列出。这些是工作论文，不是经同行评审的期刊文章。",
+    "paper_meta": "SSRN 工作论文，{year}",
+    "synced": "由 GitHub 公开个人资料自动添加，尚无专门编写的摘要。",
+    "items": {
+      "7089919": "从概念上说明：当所依赖的信息可能被操纵时，分析如何保持可靠。",
+      "7200358": "主张保护信息来源的完整性应贯穿整个分析过程，而不只是放在最后。",
+      "7210139": "一项概念性研究，探讨组织在事件高度不确定时如何解读信息并作出决策。"
+    },
+    "books": "图书",
+    "books_note": "已出版土耳其语、英语和西班牙语版本。",
+    "editions": {
+      "tr": "土耳其语版",
+      "en": "英语版",
+      "es": "西班牙语版"
+    }
+  },
+  "practice": {
+    "title": "实践",
+    "skills": "技术实践",
+    "skills_items": [
+      [
+        "语言",
+        "Python、TypeScript 与 SQL"
+      ],
+      [
+        "研究工程",
+        "可复现的测试用例、明确的参考标签与误差分析"
+      ],
+      [
+        "数据",
+        "统计学与数据科学"
+      ],
+      [
+        "安全",
+        "针对获授权材料，范围明确的本地防御性工作"
+      ]
+    ],
+    "labels": "如何标注各类陈述",
+    "labels_items": [
+      [
+        "已观察的证据",
+        "实际运行并记录、且说明了适用范围的结果。"
+      ],
+      [
+        "可用原型",
+        "可以试用的软件，不声称具有普遍有效性。"
+      ],
+      [
+        "拟议研究",
+        "尚未经过检验的问题或设计。"
+      ]
+    ],
+    "ecosystem": "其他软件项目",
+    "ecosystem_note": "与上方的开源仓库相互独立，各有自己的网站。",
+    "ecosystem_items": {
+      "chronolife": [
+        "开发中",
+        "健康与生活方式软件。"
+      ],
+      "eventica": [
+        "持续开发中",
+        "活动管理软件。"
+      ],
+      "ekinseyir": [
+        "平台原型",
+        "农产品采购与供应链平台。"
+      ]
+    }
+  },
+  "discovery": {
+    "title": "发现",
+    "intro": "供爬虫、智能体和语言模型读取的纯文件，仅包含公开文档。",
+    "items": {
+      "llms": "面向语言模型的公开项目指南",
+      "ard": "Agentic Resource Discovery 目录",
+      "catalog": "人工智能目录",
+      "robots": "爬虫规则与站点地图列表",
+      "sitemap": "本网站五种语言的地址",
+      "skill_lrc": "Local Release Check 只读指南",
+      "skill_bvl": "Bibliographic Verification Lab 只读指南",
+      "llms_lrc": "面向语言模型的 Local Release Check 指南"
+    }
+  },
+  "footer": {
+    "role": "独立研究者、软件开发者、作者。",
+    "provenance": "来源信息",
+    "source": "来源资料页",
+    "snapshot": "最近一次有效快照",
+    "privacy": "加载本页时不使用 Cookie、不做统计分析，也不向第三方发送请求。"
+  }
+}

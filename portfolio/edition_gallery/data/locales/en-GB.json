@@ -1,0 +1,18 @@
+{
+  "heading": "Books",
+  "intro": "One book in three language editions.",
+  "languages": {"tr": "Turkish", "en": "English", "es": "Spanish"},
+  "author": "Author",
+  "language": "Language",
+  "stores": "Store pages",
+  "official_site": "Official book site",
+  "author_catalogue": "Author page on Google Play",
+  "cover_alt": "Front cover of {title}",
+  "cover_link": "View {title} on Kobo",
+  "store_suffix": "{title}, {language}",
+  "controls": "Choose an edition",
+  "previous": "Previous edition",
+  "next": "Next edition",
+  "pick": "Show {title}, {language}",
+  "status": "Edition {current} of {total}: {title}, {language}"
+}

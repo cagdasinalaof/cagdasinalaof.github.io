@@ -1,0 +1,159 @@
+{
+  "schema": 1,
+  "taken_at": "2026-12-30",
+  "profile": {
+    "id": null,
+    "name": "Çağdaş İNAL",
+    "bio": "Independent researcher | Cybersecurity specialist | Full-stack developer | AI evaluation, data science & project management"
+  },
+  "repos": [
+    {
+      "id": 1511882278,
+      "name": "bibliographic-verification-lab",
+      "description": null,
+      "language": "Python",
+      "archived": null,
+      "fork": null,
+      "updated_at": null
+    },
+    {
+      "id": 1513516913,
+      "name": "cagdasinalaof",
+      "description": null,
+      "language": null,
+      "archived": null,
+      "fork": null,
+      "updated_at": null
+    },
+    {
+      "id": 1517457862,
+      "name": "cagdasinalaof.github.io",
+      "description": null,
+      "language": "HTML",
+      "archived": null,
+      "fork": null,
+      "updated_at": null
+    },
+    {
+      "id": 1513596949,
+      "name": "defensive-source-audit",
+      "description": null,
+      "language": "Python",
+      "archived": null,
+      "fork": null,
+      "updated_at": null
+    },
+    {
+      "id": 1474259729,
+      "name": "depth-of-field",
+      "description": null,
+      "language": "TypeScript",
+      "archived": null,
+      "fork": null,
+      "updated_at": null
+    },
+    {
+      "id": 1388820795,
+      "name": "first",
+      "description": null,
+      "language": null,
+      "archived": null,
+      "fork": null,
+      "updated_at": null
+    },
+    {
+      "id": 1517266400,
+      "name": "local-release-check",
+      "description": null,
+      "language": "Python",
+      "archived": null,
+      "fork": null,
+      "updated_at": null
+    }
+  ],
+  "readme": {
+    "flagship": [
+      {
+        "repo": "bibliographic-verification-lab",
+        "title": "Bibliographic Verification Lab"
+      },
+      {
+        "repo": "defensive-source-audit",
+        "title": "Defensive Source Audit"
+      },
+      {
+        "repo": "depth-of-field",
+        "title": "Depth of Field"
+      }
+    ],
+    "publications": [
+      {
+        "ssrn": 7089919,
+        "year": 2026,
+        "title": "Defensive Hybrid Intelligence: An Integrative Theory of Intelligence Production Under Adversarial Information Conditions",
+        "url": "https://doi.org/10.2139/ssrn.7089919"
+      },
+      {
+        "ssrn": 7200358,
+        "year": 2026,
+        "title": "Defending the Well: Cognitive Defence as a Structural Layer of Intelligence Production",
+        "url": "https://doi.org/10.2139/ssrn.7200358"
+      },
+      {
+        "ssrn": 7210139,
+        "year": 2026,
+        "title": "The Organizational Intelligence Framework for High-Uncertainty Event Management",
+        "url": "https://ssrn.com/abstract=7210139"
+      }
+    ],
+    "sections": {
+      "": "21758fdffbee4aef",
+      "Flagship projects": "3605b89a70fac9ca",
+      "Research & publications": "9843ec18c58a1c91",
+      "Experience & technical practice": "f6742275c8ee6200",
+      "Books & publishing": "9eea401bb265d7b3",
+      "Connect": "f01890bb36bc28e9"
+    },
+    "sha": "cfa939c54dec1a55bbe43ae41ef6e2ad1b1f620d",
+    "uncertain": false,
+    "reviewed_sha": "cfa939c54dec1a55bbe43ae41ef6e2ad1b1f620d"
+  },
+  "books": [
+    {
+      "id": "tr",
+      "title": "İstihbarat Teorisi 2026",
+      "isbn": "9798240930553",
+      "asin": null,
+      "links": {
+        "kobo": "https://www.kobo.com/tr/tr/ebook/stihbarat-teorisi-2026",
+        "apple": "https://books.apple.com/us/book/i-stihbarat-teorisi-2026/id6778183090",
+        "google": "https://play.google.com/store/books/details?id=xbXjEQAAQBAJ"
+      }
+    },
+    {
+      "id": "en",
+      "title": "Intelligence Theory 2026",
+      "isbn": "9798256121396",
+      "asin": "B0H7FN6PNY",
+      "links": {
+        "kobo": "https://www.kobo.com/ca/en/ebook/intelligence-theory-2026",
+        "booktopia": "https://www.booktopia.com.au/intelligence-theory-2026-cagdas-inal/ebook/9798256121396.html",
+        "apple": "https://books.apple.com/us/book/intelligence-theory-2026/id6786909818",
+        "google": "https://play.google.com/store/books/details?id=rXbwEQAAQBAJ",
+        "amazon": "https://www.amazon.com/dp/B0H7FN6PNY"
+      }
+    },
+    {
+      "id": "es",
+      "title": "Teoría de la Inteligencia 2026",
+      "isbn": "9798349455094",
+      "asin": "B0H7T6D4MN",
+      "links": {
+        "kobo": "https://www.kobo.com/mx/es/ebook/teoria-de-la-inteligencia-2026-es",
+        "apple": "https://books.apple.com/us/book/teor%C3%ADa-de-la-inteligencia-2026/id6787715770",
+        "google": "https://play.google.com/store/books/details?id=7J_xEQAAQBAJ",
+        "amazon": "https://www.amazon.com/dp/B0H7T6D4MN"
+      }
+    }
+  ]
+}

@@ -1,0 +1,113 @@
+{
+  "content_revision": "2026-12-30",
+  "person": {
+    "name": "Çağdaş İNAL",
+    "links": {
+      "orcid": "https://orcid.org/0009-0006-2721-8749",
+      "github": "https://github.com/cagdasinalaof",
+      "author": "https://www.cagdasinal.com.tr/",
+      "linkedin": "https://www.linkedin.com/in/cagdasinal/"
+    }
+  },
+  "locales": [
+    {"key": "en", "lang": "en-GB", "path": "", "autonym": "English", "og": "en_GB"},
+    {"key": "tr", "lang": "tr", "path": "tr/", "autonym": "Türkçe", "og": "tr_TR"},
+    {"key": "zh-hans", "lang": "zh-Hans", "path": "zh-hans/", "autonym": "简体中文", "og": "zh_CN"},
+    {"key": "es", "lang": "es", "path": "es/", "autonym": "Español", "og": "es_ES"},
+    {"key": "ko", "lang": "ko", "path": "ko/", "autonym": "한국어", "og": "ko_KR"}
+  ],
+  "projects": [
+    {
+      "id": "bvl",
+      "repo_id": 1511882278,
+      "repo": "bibliographic-verification-lab",
+      "title": "Bibliographic Verification Lab",
+      "language": "Python",
+      "tone": "prototype",
+      "links": [
+        ["site", "/bibliographic-verification-lab/"],
+        ["demo", "https://huggingface.co/spaces/cagdasinal/bibliographic-verification-demo"],
+        ["source", "https://github.com/cagdasinalaof/bibliographic-verification-lab"]
+      ]
+    },
+    {
+      "id": "dsa",
+      "repo_id": 1513596949,
+      "repo": "defensive-source-audit",
+      "title": "Defensive Source Audit",
+      "language": "Python",
+      "version": "0.4.1",
+      "tone": "verified",
+      "links": [
+        ["release", "https://github.com/cagdasinalaof/defensive-source-audit/releases/tag/v0.4.1"],
+        ["source", "https://github.com/cagdasinalaof/defensive-source-audit"]
+      ]
+    },
+    {
+      "id": "lrc",
+      "repo_id": 1517266400,
+      "repo": "local-release-check",
+      "title": "Local Release Check",
+      "language": "Python",
+      "version": "0.1.1",
+      "tone": "prototype",
+      "links": [
+        ["site", "/local-release-check/"],
+        ["release", "https://github.com/cagdasinalaof/local-release-check/releases/tag/v0.1.1"],
+        ["source", "https://github.com/cagdasinalaof/local-release-check"]
+      ]
+    },
+    {
+      "id": "dof",
+      "repo_id": 1474259729,
+      "repo": "depth-of-field",
+      "title": "Depth of Field",
+      "language": "TypeScript",
+      "tone": "neutral",
+      "links": [
+        ["site", "/depth-of-field/"],
+        ["source", "https://github.com/cagdasinalaof/depth-of-field"]
+      ],
+      "based_on": {"name": "Depth of Field", "author": "Jack Herrington", "license": "https://spdx.org/licenses/MIT.html"}
+    }
+  ],
+  "other_repos": {"cagdasinalaof": 1513516913, "cagdasinalaof.github.io": 1517457862},
+  "papers": [
+    {
+      "ssrn": 7089919,
+      "year": 2026,
+      "title": "Defensive Hybrid Intelligence: An Integrative Theory of Intelligence Production Under Adversarial Information Conditions"
+    },
+    {
+      "ssrn": 7200358,
+      "year": 2026,
+      "title": "Defending the Well: Cognitive Defence as a Structural Layer of Intelligence Production"
+    },
+    {
+      "ssrn": 7210139,
+      "year": 2026,
+      "title": "The Organizational Intelligence Framework for High-Uncertainty Event Management"
+    }
+  ],
+  "books": [
+    {"id": "tr", "lang": "tr", "title": "İstihbarat Teorisi 2026", "isbn": "9798240930553", "url": "https://www.kobo.com/tr/tr/ebook/stihbarat-teorisi-2026"},
+    {"id": "en", "lang": "en", "title": "Intelligence Theory 2026", "isbn": "9798256121396", "url": "https://www.kobo.com/ca/en/ebook/intelligence-theory-2026"},
+    {"id": "es", "lang": "es", "title": "Teoría de la Inteligencia 2026", "isbn": "9798349455094", "url": "https://www.kobo.com/mx/es/ebook/teoria-de-la-inteligencia-2026-es"}
+  ],
+  "book_site": "https://istihbaratteorisi.com.tr/",
+  "ecosystem": [
+    {"id": "chronolife", "title": "ChronoLife", "url": "https://chronolife.com.tr/"},
+    {"id": "eventica", "title": "Eventica®", "url": "https://kpopworld.blog/eventica-events/en/"},
+    {"id": "ekinseyir", "title": "Ekinseyir", "url": "https://www.ekinseyir.com.tr/"}
+  ],
+  "discovery": [
+    ["llms", "/llms.txt"],
+    ["ard", "/.well-known/ard.json"],
+    ["catalog", "/.well-known/ai-catalog.json"],
+    ["robots", "/robots.txt"],
+    ["sitemap", "/sitemap.xml"],
+    ["skill_lrc", "/skills/local-release-check/SKILL.md"],
+    ["skill_bvl", "/skills/bibliographic-verification-lab/SKILL.md"],
+    ["llms_lrc", "/local-release-check/llms.txt"]
+  ]
+}

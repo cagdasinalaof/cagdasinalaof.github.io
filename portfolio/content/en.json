@@ -1,0 +1,214 @@
+{
+  "meta": {
+    "title": "Çağdaş İNAL — Evidence before confidence",
+    "description": "Independent researcher, software developer and author. Open-source tools and research on AI evaluation, defensive source review and reproducible evidence.",
+    "og_alt": "Çağdaş İNAL — Evidence before confidence. Independent research and open-source engineering."
+  },
+  "ui": {
+    "skip": "Skip to main content",
+    "menu": "Menu",
+    "nav_label": "Main navigation",
+    "languages": "Languages",
+    "home": "Çağdaş İNAL, home",
+    "motion": "Globe motion"
+  },
+  "nav": {
+    "projects": "Projects",
+    "research": "Research",
+    "publications": "Publications",
+    "practice": "Practice",
+    "discovery": "Discovery"
+  },
+  "hero": {
+    "eyebrow": "INDEPENDENT RESEARCH & OPEN-SOURCE ENGINEERING",
+    "tagline": "Evidence before confidence.",
+    "thesis": "I am an independent researcher, software developer and author. I build research software and defensive tools that put independent evidence ahead of model confidence, and I document what each one does not show.",
+    "caption": "FIG. 01 — GLOBAL CITY INDEX · GEOGRAPHIC ILLUSTRATION, NOT LIVE DATA",
+    "alt": "Interactive globe with city markers: İzmir, İstanbul, Seoul, London, Paris and Singapore.",
+    "globe_locale": "en"
+  },
+  "links": {
+    "orcid": "ORCID",
+    "github": "GitHub",
+    "author": "Author website",
+    "linkedin": "LinkedIn",
+    "site": "Project website",
+    "demo": "Live prototype",
+    "source": "Source code",
+    "release": "Release v{version}",
+    "kobo": "View on Kobo",
+    "book_site": "Book website",
+    "visit": "Visit website"
+  },
+  "projects": {
+    "title": "Flagship projects",
+    "intro": "Each entry states what the software does, what evidence is published and what it does not claim.",
+    "does": "What it does",
+    "evidence": "Published evidence",
+    "origin": "Origin",
+    "limits": "Not claimed",
+    "items": {
+      "bvl": {
+        "status": "Early-stage prototype",
+        "does": "Compares model responses on fictional library catalogue records with reference labels set by an independent, deterministic rule.",
+        "evidence": "A public prototype and its source code. They show how models can agree and still be wrong together.",
+        "limits": "Not a validated benchmark. The catalogue records are fictional."
+      },
+      "dsa": {
+        "status": "v0.4.1, tests published",
+        "does": "Reviews source code you are authorised to inspect, locally and read-only, with the Python standard library alone. It redacts what it flags, checks syntax, lists dependencies and writes deterministic evidence packages.",
+        "evidence": "90 regression tests on the published v0.4.1 platform matrix. Intel macOS and Windows are untested.",
+        "limits": "Not a penetration test and not a security certification."
+      },
+      "lrc": {
+        "status": "v0.1.1, early preview",
+        "does": "Runs local checks you already trust, packages a prepared directory as a ZIP file and verifies the result with SHA-256. Offline-first; needs Python 3.10 or later.",
+        "evidence": "The published v0.1.1 tests pass on Linux and Windows, with one POSIX-only test skipped on Windows. macOS is untested.",
+        "limits": "Complements CI and does not replace it. It does not sign releases."
+      },
+      "dof": {
+        "status": "Adaptation",
+        "does": "An interactive visualiser for photographic depth of field, written in TypeScript.",
+        "evidence": "A Turkish adaptation and extension of Jack Herrington’s MIT-licensed project. The original attribution is preserved.",
+        "limits": "Not entirely original software. It builds on Jack Herrington’s work."
+      }
+    }
+  },
+  "repos": {
+    "title": "All public repositories",
+    "intro": "Generated from a validated snapshot of public GitHub metadata. The project descriptions above are curated separately and do not change with it.",
+    "bio": "Profile text on GitHub",
+    "untranslated": "English text from GitHub",
+    "none": "No description published",
+    "archived": "Archived",
+    "fork": "Fork",
+    "updated": "Updated {date}",
+    "listed": "Featured in the public GitHub profile. No curated summary yet.",
+    "notes": {
+      "bibliographic-verification-lab": "Research prototype for verifying fictional library catalogue records.",
+      "cagdasinalaof": "Public GitHub profile page.",
+      "cagdasinalaof.github.io": "Source of this website.",
+      "defensive-source-audit": "Local, read-only source review with the Python standard library.",
+      "depth-of-field": "Photographic depth-of-field visualiser, adapted from an MIT-licensed project.",
+      "local-release-check": "Local release checks, packaging and SHA-256 verification."
+    }
+  },
+  "research": {
+    "title": "Research programme",
+    "name": "Dynamic Decision Authority Between Humans and Artificial Intelligence",
+    "lead": "When can a system’s answer be accepted, and when should someone check it first? The programme keeps two things apart: how likely an answer is to be right, and whether the system has the authority to act on it.",
+    "questions": [
+      [
+        "Model agreement and joint error",
+        "Can agreement between models be mistaken for correctness?"
+      ],
+      [
+        "Independent verification",
+        "Does a separate evidence check reveal errors that models share?"
+      ],
+      [
+        "Uncertainty and abstention",
+        "When should a decision be reviewed rather than accepted?"
+      ],
+      [
+        "Human–AI collaboration",
+        "How can complementary review be evaluated responsibly?"
+      ]
+    ],
+    "stage_title": "Current stage",
+    "stage": "The present work is an early prototype on fictional records. The distinction between evidence and authority is a proposal, not an established result. Studies with human participants are a possible later stage and would need independent ethics review and informed consent. No human study is reported here."
+  },
+  "publications": {
+    "title": "Publications",
+    "papers": "Working papers",
+    "papers_note": "Publicly listed on SSRN. These are working papers, not peer-reviewed journal articles.",
+    "paper_meta": "SSRN working paper, {year}",
+    "synced": "Added from the public GitHub profile. No curated summary yet.",
+    "items": {
+      "7089919": "A conceptual account of how analysis can stay reliable when the information it depends on may have been manipulated.",
+      "7200358": "Argues that protecting the integrity of sources belongs throughout the analytical process, not only at its end.",
+      "7210139": "A conceptual study of how organisations interpret information and make decisions when events are highly uncertain."
+    },
+    "books": "Books",
+    "books_note": "Published in Turkish, English and Spanish editions.",
+    "editions": {
+      "tr": "Turkish edition",
+      "en": "English edition",
+      "es": "Spanish edition"
+    }
+  },
+  "practice": {
+    "title": "Practice",
+    "skills": "Technical practice",
+    "skills_items": [
+      [
+        "Languages",
+        "Python, TypeScript and SQL"
+      ],
+      [
+        "Research engineering",
+        "Reproducible test cases, explicit reference labels and error analysis"
+      ],
+      [
+        "Data",
+        "Statistics and data science"
+      ],
+      [
+        "Security",
+        "Bounded, local and defensive work on authorised material"
+      ]
+    ],
+    "labels": "How claims are labelled",
+    "labels_items": [
+      [
+        "Observed evidence",
+        "Something that was run and recorded, with its scope stated."
+      ],
+      [
+        "Working prototype",
+        "Software you can try, with no claim of general validity."
+      ],
+      [
+        "Proposed research",
+        "A question or design that has not been tested yet."
+      ]
+    ],
+    "ecosystem": "Other software projects",
+    "ecosystem_note": "Separate from the open-source repositories above. Each has its own website.",
+    "ecosystem_items": {
+      "chronolife": [
+        "In development",
+        "Health and lifestyle software."
+      ],
+      "eventica": [
+        "Development ongoing",
+        "Event management software."
+      ],
+      "ekinseyir": [
+        "Platform prototype",
+        "Agricultural procurement and supply-chain platform."
+      ]
+    }
+  },
+  "discovery": {
+    "title": "Discovery",
+    "intro": "Plain files for crawlers, agents and language models. They contain public documentation only.",
+    "items": {
+      "llms": "Guide to the public projects for language models",
+      "ard": "Agentic Resource Discovery catalogue",
+      "catalog": "AI catalogue",
+      "robots": "Crawler rules and sitemap list",
+      "sitemap": "Addresses of this website in five languages",
+      "skill_lrc": "Read-only guidance for Local Release Check",
+      "skill_bvl": "Read-only guidance for Bibliographic Verification Lab",
+      "llms_lrc": "Local Release Check guide for language models"
+    }
+  },
+  "footer": {
+    "role": "Independent researcher, software developer and author.",
+    "provenance": "Provenance",
+    "source": "Source profile",
+    "snapshot": "Last-known-good snapshot",
+    "privacy": "No cookies, no analytics and no third-party requests when this page loads."
+  }
+}

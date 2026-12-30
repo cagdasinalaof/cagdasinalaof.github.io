@@ -1,0 +1,18 @@
+{
+  "heading": "著作",
+  "intro": "同一本书，三种语言版本。",
+  "languages": {"tr": "土耳其语", "en": "英语", "es": "西班牙语"},
+  "author": "作者",
+  "language": "语言",
+  "stores": "书店页面",
+  "official_site": "图书官方网站",
+  "author_catalogue": "Google Play 作者页面",
+  "cover_alt": "《{title}》封面",
+  "cover_link": "在 Kobo 上查看《{title}》",
+  "store_suffix": "《{title}》，{language}",
+  "controls": "选择版本",
+  "previous": "上一个版本",
+  "next": "下一个版本",
+  "pick": "显示《{title}》，{language}",
+  "status": "第 {current} 个版本，共 {total} 个：《{title}》，{language}"
+}

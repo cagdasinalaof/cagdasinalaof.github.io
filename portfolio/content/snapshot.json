@@ -1,0 +1,159 @@
+{
+  "schema": 1,
+  "taken_at": "2026-12-30T03:17:32Z",
+  "profile": {
+    "id": 179735550,
+    "name": "Çağdaş İNAL",
+    "bio": "Independent researcher | Cybersecurity specialist | Full-stack developer | AI evaluation, data science & project management"
+  },
+  "repos": [
+    {
+      "id": 1511882278,
+      "name": "bibliographic-verification-lab",
+      "description": "Early-stage research prototype for bibliographic evidence verification, multi-model AI evaluation and human–AI decision authority. Synthetic cases; reproducible tests.",
+      "language": "Python",
+      "archived": false,
+      "fork": false,
+      "updated_at": "2026-12-27T15:58:34Z"
+    },
+    {
+      "id": 1513516913,
+      "name": "cagdasinalaof",
+      "description": "Çağdaş İNAL | Independent researcher, AI evaluation, cybersecurity, full-stack software development, books and publications.",
+      "language": null,
+      "archived": false,
+      "fork": false,
+      "updated_at": "2026-12-27T09:27:36Z"
+    },
+    {
+      "id": 1517457862,
+      "name": "cagdasinalaof.github.io",
+      "description": "Public project directory, machine-readable documentation and Agentic Resource Discovery metadata.",
+      "language": "HTML",
+      "archived": false,
+      "fork": false,
+      "updated_at": "2026-12-30T02:08:15Z"
+    },
+    {
+      "id": 1513596949,
+      "name": "defensive-source-audit",
+      "description": "Read-only local source review: redacted secret indicators, Python syntax checks, dependency inventory and reproducible tests. No remote targets.",
+      "language": "Python",
+      "archived": false,
+      "fork": false,
+      "updated_at": "2026-12-27T10:46:31Z"
+    },
+    {
+      "id": 1474259729,
+      "name": "depth-of-field",
+      "description": "Depth of field (alan derinliği) projesi: tanımlar, hsaplamalar ve notlar.",
+      "language": "TypeScript",
+      "archived": false,
+      "fork": false,
+      "updated_at": "2026-11-27T11:49:52Z"
+    },
+    {
+      "id": 1388820795,
+      "name": "first",
+      "description": null,
+      "language": null,
+      "archived": false,
+      "fork": false,
+      "updated_at": "2026-09-26T07:53:44Z"
+    },
+    {
+      "id": 1517266400,
+      "name": "local-release-check",
+      "description": "Offline-first Python CLI for release engineering: run trusted local tests, package build artifacts, verify ZIP integrity with SHA-256, and emit JSON evidence.",
+      "language": "Python",
+      "archived": false,
+      "fork": false,
+      "updated_at": "2026-12-29T23:33:05Z"
+    }
+  ],
+  "readme": {
+    "publications": [
+      {
+        "ssrn": 7089919,
+        "year": 2026,
+        "title": "Defensive Hybrid Intelligence: An Integrative Theory of Intelligence Production Under Adversarial Information Conditions",
+        "url": "https://doi.org/10.2139/ssrn.7089919"
+      },
+      {
+        "ssrn": 7200358,
+        "year": 2026,
+        "title": "Defending the Well: Cognitive Defence as a Structural Layer of Intelligence Production",
+        "url": "https://doi.org/10.2139/ssrn.7200358"
+      },
+      {
+        "ssrn": 7210139,
+        "year": 2026,
+        "title": "The Organizational Intelligence Framework for High-Uncertainty Event Management",
+        "url": "https://ssrn.com/abstract=7210139"
+      }
+    ],
+    "flagship": [
+      {
+        "repo": "bibliographic-verification-lab",
+        "title": "Bibliographic Verification Lab"
+      },
+      {
+        "repo": "defensive-source-audit",
+        "title": "Defensive Source Audit"
+      },
+      {
+        "repo": "depth-of-field",
+        "title": "Depth of Field"
+      }
+    ],
+    "sections": {
+      "": "21758fdffbee4aef",
+      "Flagship projects": "3605b89a70fac9ca",
+      "Research & publications": "9843ec18c58a1c91",
+      "Experience & technical practice": "f6742275c8ee6200",
+      "Books & publishing": "9eea401bb265d7b3",
+      "Connect": "f01890bb36bc28e9"
+    },
+    "sha": "cfa939c54dec1a55bbe43ae41ef6e2ad1b1f620d",
+    "uncertain": false,
+    "reviewed_sha": "cfa939c54dec1a55bbe43ae41ef6e2ad1b1f620d"
+  },
+  "books": [
+    {
+      "id": "tr",
+      "title": "İstihbarat Teorisi 2026",
+      "isbn": "9798240930553",
+      "asin": null,
+      "links": {
+        "kobo": "https://www.kobo.com/tr/tr/ebook/stihbarat-teorisi-2026",
+        "apple": "https://books.apple.com/us/book/i-stihbarat-teorisi-2026/id6778183090",
+        "google": "https://play.google.com/store/books/details?id=xbXjEQAAQBAJ"
+      }
+    },
+    {
+      "id": "en",
+      "title": "Intelligence Theory 2026",
+      "isbn": "9798256121396",
+      "asin": "B0H7FN6PNY",
+      "links": {
+        "kobo": "https://www.kobo.com/ca/en/ebook/intelligence-theory-2026",
+        "booktopia": "https://www.booktopia.com.au/intelligence-theory-2026-cagdas-inal/ebook/9798256121396.html",
+        "apple": "https://books.apple.com/us/book/intelligence-theory-2026/id6786909818",
+        "google": "https://play.google.com/store/books/details?id=rXbwEQAAQBAJ",
+        "amazon": "https://www.amazon.com/dp/B0H7FN6PNY"
+      }
+    },
+    {
+      "id": "es",
+      "title": "Teoría de la Inteligencia 2026",
+      "isbn": "9798349455094",
+      "asin": "B0H7T6D4MN",
+      "links": {
+        "kobo": "https://www.kobo.com/mx/es/ebook/teoria-de-la-inteligencia-2026-es",
+        "apple": "https://books.apple.com/us/book/teor%C3%ADa-de-la-inteligencia-2026/id6787715770",
+        "google": "https://play.google.com/store/books/details?id=7J_xEQAAQBAJ",
+        "amazon": "https://www.amazon.com/dp/B0H7T6D4MN"
+      }
+    }
+  ]
+}
