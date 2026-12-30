@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "taken_at": "2026-12-30T03:17:32Z",
+  "taken_at": "2026-12-30T03:48:56Z",
   "profile": {
     "id": 179735550,
     "name": "Çağdaş İNAL",
@@ -72,6 +72,20 @@
     }
   ],
   "readme": {
+    "flagship": [
+      {
+        "repo": "bibliographic-verification-lab",
+        "title": "Bibliographic Verification Lab"
+      },
+      {
+        "repo": "defensive-source-audit",
+        "title": "Defensive Source Audit"
+      },
+      {
+        "repo": "depth-of-field",
+        "title": "Depth of Field"
+      }
+    ],
     "publications": [
       {
         "ssrn": 7089919,
@@ -92,31 +106,17 @@
         "url": "https://ssrn.com/abstract=7210139"
       }
     ],
-    "flagship": [
-      {
-        "repo": "bibliographic-verification-lab",
-        "title": "Bibliographic Verification Lab"
-      },
-      {
-        "repo": "defensive-source-audit",
-        "title": "Defensive Source Audit"
-      },
-      {
-        "repo": "depth-of-field",
-        "title": "Depth of Field"
-      }
-    ],
     "sections": {
       "": "21758fdffbee4aef",
       "Flagship projects": "3605b89a70fac9ca",
       "Research & publications": "9843ec18c58a1c91",
       "Experience & technical practice": "f6742275c8ee6200",
-      "Books & publishing": "9eea401bb265d7b3",
+      "Books & publishing": "1038949481a67d87",
       "Connect": "f01890bb36bc28e9"
     },
-    "sha": "cfa939c54dec1a55bbe43ae41ef6e2ad1b1f620d",
+    "sha": "8f75caf1c053b74a741a5935f6a2fd3da11cba8a",
     "uncertain": false,
-    "reviewed_sha": "cfa939c54dec1a55bbe43ae41ef6e2ad1b1f620d"
+    "reviewed_sha": "8f75caf1c053b74a741a5935f6a2fd3da11cba8a"
   },
   "books": [
     {
