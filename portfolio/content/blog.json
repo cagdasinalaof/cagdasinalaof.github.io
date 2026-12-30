@@ -1,0 +1,458 @@
+{
+  "schema": 1,
+  "articles": [
+    {
+      "id": 169,
+      "series": "01",
+      "language": "en",
+      "status": "publish",
+      "published_at": "2026-12-25T06:00:00Z",
+      "canonical": "https://www.cagdasinal.com.tr/it2026-en-rethinking-information-literacy-education-from-memorisation-to-verification/",
+      "slug": "rethinking-information-literacy-education-from-memorisation-to-verification",
+      "title": "Rethinking Information Literacy Education: From Memorisation to Verification",
+      "excerpt": "Information literacy education should assess verification, original sources and uncertainty, not simply memorised rules or trustworthy-looking websites.",
+      "cover": "blog/article-01.webp",
+      "cover_alt": "Students and a tutor compare printed sources beside a laptop in a library.",
+      "blocks": [
+        {
+          "tag": "p",
+          "text": "A student who can recite the definition of a reliable source may still repeat a false statement encountered online. Knowing the vocabulary of information literacy is useful, but recognising credibility in a changing information environment requires a different skill. I believe education should increasingly measure the ability to investigate a claim, rather than simply remember a set of rules about trustworthy information."
+        },
+        {
+          "tag": "h2",
+          "text": "The limitation of the traditional checklist"
+        },
+        {
+          "tag": "p",
+          "text": "Consider a hypothetical student researching whether a school programme improves reading. A polished website cites a university, includes charts and uses professional language. A traditional checklist might reward those features. Yet the student has not established whether the university produced the study, whether the chart represents the original results, or whether the programme’s sponsor has an interest in the conclusion."
+        },
+        {
+          "tag": "p",
+          "text": "The problem is not that checklists are useless. It is that a checklist focused on the appearance of a page may substitute superficial indicators for an actual examination of the claim."
+        },
+        {
+          "tag": "p",
+          "text": "A useful way to distinguish a surface cue from substantive evidence is to ask whether the conclusion would remain credible if the page looked different. If the same claim appeared on an unpolished blog, would the supporting research still be persuasive? Conversely, if a misleading conclusion were presented in an elegant infographic, would our assessment change? The exercise separates presentation from justification. It also exposes a limitation in the opposite direction: an unconventional source may contain accurate primary material, provided its authenticity and relevance can be evaluated."
+        },
+        {
+          "tag": "h2",
+          "text": "What the research suggests"
+        },
+        {
+          "tag": "p",
+          "text": "In a comparative study published in 2019, Sam Wineburg and Sarah McGrew observed how professional fact-checkers, historians and university students evaluated unfamiliar online material. The fact-checkers characteristically consulted external sources to assess the original site, rather than relying solely on its own presentation. The researchers called this approach lateral reading."
+        },
+        {
+          "tag": "p",
+          "text": "A 2021 study by Joel Breakstone and colleagues incorporated source-evaluation activities into an asynchronous university nutrition course. Participants’ evaluation performance improved between the initial and final assessments, and more students used lateral reading afterwards. These findings suggest that practising verification strategies within disciplinary teaching can help. They do not establish that every course or intervention will produce the same results, nor do they guarantee lasting improvements."
+        },
+        {
+          "tag": "p",
+          "text": "There is a distinction here between checking a publisher’s reputation and examining a particular assertion. A generally reputable institution can make a mistake; a less familiar publisher can report an accurate result. Students therefore need experience of both levels of inquiry. One exercise might ask them to investigate the identity and purpose of a website, then trace one statistic to the original table. The important assessment is whether the student can explain the relationship between that statistic and the claim, rather than merely collect links."
+        },
+        {
+          "tag": "h2",
+          "text": "My proposal: assess the investigation, not just the answer"
+        },
+        {
+          "tag": "p",
+          "text": "I would introduce a brief verification exercise into existing courses, rather than make information literacy an isolated subject. History students could trace a historical claim to a primary record. Economics students could compare a report about employment with the statistical agency’s methodological notes. Science students could identify whether an article cites an experiment or merely a commentary."
+        },
+        {
+          "tag": "p",
+          "text": "Each student would submit a concise audit: the claim being tested, the original source if located, independent corroboration or contrary evidence, the limits of what can be established, and a revised conclusion. A well-supported conclusion of “insufficient evidence” should be an acceptable outcome, not a failure."
+        },
+        {
+          "tag": "p",
+          "text": "I would evaluate whether pupils can distinguish an original source from a repetition, identify the producer’s interests, and explain their uncertainty. Teachers could also ask students to repeat the exercise with a claim they initially agreed with. This would reduce the temptation to treat verification as a weapon against only those opinions we dislike. The precise curriculum should be tested in schools rather than imposed on the assumption that one format fits every age group."
+        },
+        {
+          "tag": "p",
+          "text": "A pilot lesson could begin with pairs of students reaching different assessments from the same set of public materials. Instead of asking whose conclusion is right immediately, the teacher would examine what each pair checked, what it overlooked and what information would resolve the disagreement. A subsequent exercise using unfamiliar material could test whether the students transfer the approach without prompts. This is particularly important because a successful lesson is not necessarily evidence of an enduring skill. The evaluation should also give teachers an opportunity to refine the tasks without penalising students for honest mistakes."
+        },
+        {
+          "tag": "h2",
+          "text": "An ethical habit worth developing"
+        },
+        {
+          "tag": "p",
+          "text": "Verification should not become an excuse to collect personal information about strangers. Students can investigate public claims and published materials without turning a routine assignment into an inquiry about someone’s private life. The purpose is informed citizenship and intellectual independence."
+        },
+        {
+          "tag": "p",
+          "text": "This proposal reflects an argument that runs through my book Intelligence Theory 2026: acquiring information and understanding its evidential value are fundamentally different activities. The next generation must learn both, and our educational methods should reward the reasoning that connects them. My opening essay, Why Intelligence Literacy Matters in the Age of Artificial Intelligence, sets out that broader challenge; here I have proposed a practical educational response."
+        },
+        {
+          "tag": "p",
+          "text": "Should good information-literacy assessment give students credit for explaining why a conclusion cannot yet be established?"
+        },
+        {
+          "tag": "h2",
+          "text": "References"
+        },
+        {
+          "tag": "p",
+          "text": "Wineburg, S. & McGrew, S. (2019). Lateral Reading and the Nature of Expertise: Reading Less and Learning More When Evaluating Digital Information. Teachers College Record, 121(11). doi:10.1177/016146811912101102."
+        },
+        {
+          "tag": "p",
+          "text": "Breakstone, J., Smith, M., Connors, P., Ortega, T., Kerr, D. & Wineburg, S. (2021). Lateral reading: College students learn to critically evaluate internet sources in an online course. Harvard Kennedy School Misinformation Review, 2(1). doi:10.37016/mr-2020-56."
+        }
+      ]
+    },
+    {
+      "id": 173,
+      "series": "02",
+      "language": "en",
+      "status": "publish",
+      "published_at": "2026-12-27T06:00:00Z",
+      "canonical": "https://www.cagdasinal.com.tr/it2026-en-thinking-in-probabilities-why-good-intelligence-begins-with-uncertainty/",
+      "slug": "thinking-in-probabilities-why-good-intelligence-begins-with-uncertainty",
+      "title": "Thinking in Probabilities: Why Good Intelligence Begins with Uncertainty",
+      "excerpt": "Bayesian reasoning connects prior knowledge with new evidence, helping readers distinguish what is possible from what is probable.",
+      "cover": "blog/article-02.webp",
+      "cover_alt": "Two dice, counters and an open notebook on a wooden desk.",
+      "blocks": [
+        {
+          "tag": "p",
+          "text": "Certainty is reassuring. It allows us to make decisions, defend our opinions and feel that we understand the world around us. Yet certainty can also become an obstacle to understanding, particularly when the evidence available to us is incomplete."
+        },
+        {
+          "tag": "p",
+          "text": "One of the most valuable habits in intelligence analysis is not the ability to predict everything correctly, but the willingness to revise an assessment when the evidence changes. This is where probabilistic thinking becomes useful, not only for analysts, but also for anyone who reads, researches or makes important decisions."
+        },
+        {
+          "tag": "h2",
+          "text": "The difference between possibility and probability"
+        },
+        {
+          "tag": "p",
+          "text": "Imagine receiving a message claiming that a major organisation is about to announce a significant change. The message may be accurate, but its credibility depends on more than whether the proposed change sounds plausible."
+        },
+        {
+          "tag": "p",
+          "text": "We must consider what was already known, how reliable the source is and whether other evidence supports the claim. Something can be possible without being particularly probable. Equally, an unlikely explanation should not be dismissed merely because it contradicts our expectations."
+        },
+        {
+          "tag": "p",
+          "text": "Probabilistic thinking encourages us to examine the strength of the evidence rather than treating every plausible claim as equally credible. A reasonable first estimate is a starting point, not a commitment."
+        },
+        {
+          "tag": "p",
+          "text": "An additional difficulty concerns the reference class from which we begin. If the organisation is announcing its routine annual review, the initial assessment should differ from an assessment concerning an exceptional restructuring. Both are possible, but they belong to different categories of events. Choosing an unsuitable reference class may distort the initial estimate before any new evidence is examined. A careful analyst can therefore state not only the probability assigned to an event, but also why the comparison group or previous experience is appropriate."
+        },
+        {
+          "tag": "h2",
+          "text": "What Bayesian reasoning teaches us"
+        },
+        {
+          "tag": "p",
+          "text": "Bayesian reasoning provides a structured way of understanding how new evidence can change an existing assessment. We begin with an initial estimate based on what is known and revise that estimate when relevant information becomes available."
+        },
+        {
+          "tag": "p",
+          "text": "Consider a hypothetical quality-control system. Suppose only one per cent of manufactured items are defective. An inspection identifies 90 per cent of defective items but incorrectly flags five per cent of non-defective items. Out of 10,000 items, approximately 90 genuine defects and 495 non-defective items would be flagged."
+        },
+        {
+          "tag": "p",
+          "text": "A positive result would therefore indicate a genuine defect in approximately 15 per cent of flagged cases, not 90 per cent."
+        },
+        {
+          "tag": "p",
+          "text": "The example illustrates why background information matters. Research by Gigerenzer and Hoffrage (1995) found that presenting statistical information in frequency formats can facilitate Bayesian inference. Expressing the problem in counts, as above, helps explain the difference between test sensitivity and the probability of a genuine defect after a positive result."
+        },
+        {
+          "tag": "p",
+          "text": "The numerical result also depends on the assumptions of the example. If the prevalence of defects changes, the proportion of true defects among the flagged products changes even when the test itself performs in exactly the same way. An assessment must therefore distinguish uncertainty about the event from uncertainty about the data and the model used to estimate it. A reported statistic is useful only in relation to those conditions; it should not be transferred mechanically into a different setting."
+        },
+        {
+          "tag": "h2",
+          "text": "New evidence can change an assessment"
+        },
+        {
+          "tag": "p",
+          "text": "Good analysis should remain open to revision. If additional independent inspections confirm that an item is defective, the assessment may become considerably stronger. If further inspection reveals that the original test was unreliable, confidence should decrease."
+        },
+        {
+          "tag": "p",
+          "text": "This is not inconsistency. It is responsible reasoning."
+        },
+        {
+          "tag": "p",
+          "text": "A particularly useful question is: what would make me change my mind? If we cannot identify any evidence capable of changing our opinion, we may be defending a belief rather than evaluating a conclusion."
+        },
+        {
+          "tag": "p",
+          "text": "Not every additional report deserves a full adjustment. If two seemingly separate inspections depend on the same faulty instrument, their agreement may reveal little about the true condition of the item. The evidential contribution of a new observation depends partly on whether we would expect to observe it if our main explanation were wrong. This logic is worth retaining when reading news or academic research: apparent confirmation is less informative when it is equally compatible with competing accounts."
+        },
+        {
+          "tag": "h2",
+          "text": "Communicating uncertainty honestly"
+        },
+        {
+          "tag": "p",
+          "text": "Probabilistic reasoning does not require us to attach an arbitrary percentage to every statement. Sometimes the available evidence supports only a qualitative assessment, such as likely, unlikely or uncertain."
+        },
+        {
+          "tag": "p",
+          "text": "What matters is explaining why we hold an assessment, how much confidence we have in it and what information remains missing. A carefully justified uncertainty is more useful than unsupported precision. Mellers and colleagues (2014) demonstrated how probability training, collaboration and forecasting methods can improve predictive performance in a structured tournament; the wider lesson is that judgement can benefit from deliberate practice."
+        },
+        {
+          "tag": "p",
+          "text": "There is a further distinction between an estimate and a decision. An outcome may have a low probability but severe consequences, making precaution sensible; a highly probable benefit may not justify an enormous cost. Probability describes what we expect, whereas decisions also depend on the value of possible outcomes and the available alternatives. Making that distinction explicit allows people to disagree about an action without necessarily disagreeing about the evidence."
+        },
+        {
+          "tag": "p",
+          "text": "These principles are central to Intelligence Theory 2026, where I explore the relationship between intelligence analysis, Bayesian reasoning, technology and human judgement."
+        },
+        {
+          "tag": "p",
+          "text": "Ultimately, good intelligence is not about eliminating uncertainty. It is about learning how to think responsibly within it."
+        },
+        {
+          "tag": "p",
+          "text": "What is one belief or assumption you have reconsidered after encountering new evidence?"
+        },
+        {
+          "tag": "h2",
+          "text": "Academic references"
+        },
+        {
+          "tag": "p",
+          "text": "Gigerenzer, G., & Hoffrage, U. (1995). How to improve Bayesian reasoning without instruction: Frequency formats. Psychological Review, 102(4), 684–704. doi:10.1037/0033-295X.102.4.684"
+        },
+        {
+          "tag": "p",
+          "text": "Mellers, B., et al. (2014). Psychological strategies for winning a geopolitical forecasting tournament. Psychological Science, 25(5), 1106–1115. doi:10.1177/0956797614524255"
+        }
+      ]
+    },
+    {
+      "id": 172,
+      "series": "01",
+      "language": "tr",
+      "status": "publish",
+      "published_at": "2026-12-25T06:00:00Z",
+      "canonical": "https://www.cagdasinal.com.tr/it2026-tr-bilgi-okuryazarligi-egitimini-yeniden-dusunmek-ezberden-dogrulamaya/",
+      "slug": "bilgi-okuryazarligi-egitimini-yeniden-dusunmek-ezberden-dogrulamaya",
+      "title": "Bilgi Okuryazarlığı Eğitimini Yeniden Düşünmek: Ezberden Doğrulamaya",
+      "excerpt": "Bilgi okuryazarlığı eğitimi, ezberlenen kurallar yerine kaynak doğrulama, kanıt değerlendirme ve belirsizlikle akıl yürütme becerilerini ölçmelidir.",
+      "cover": "blog/article-01.webp",
+      "cover_alt": "Kütüphanede öğrenciler ve eğitmen, dizüstü bilgisayar yanında basılı kaynakları karşılaştırıyor.",
+      "blocks": [
+        {
+          "tag": "p",
+          "text": "Güvenilir kaynağın tanımını ezbere söyleyebilen bir öğrenci, internette karşılaştığı yanlış bir ifadeyi yine de tekrarlayabilir. Bilgi okuryazarlığının kavramlarını bilmek yararlıdır; ancak sürekli değişen bir bilgi ortamında güvenilirliği ayırt etmek farklı bir beceri gerektirir. Bence eğitim, giderek daha fazla güvenilir bilgiye ilişkin kuralları ezberleme becerisi yerine bir iddiayı araştırma becerisini ölçmelidir."
+        },
+        {
+          "tag": "h2",
+          "text": "Geleneksel kontrol listesinin sınırı"
+        },
+        {
+          "tag": "p",
+          "text": "Bir okul programının okuma becerisini geliştirip geliştirmediğini araştıran varsayımsal bir öğrenci düşünelim. Profesyonel görünümlü bir internet sitesi bir üniversiteye atıfta bulunuyor, grafikler sunuyor ve akademik bir dil kullanıyor. Geleneksel bir kontrol listesi bu özellikleri olumlu değerlendirebilir. Oysa öğrenci, çalışmayı gerçekten üniversitenin yapıp yapmadığını, grafiğin özgün sonuçları temsil edip etmediğini veya programın sponsorunun sonuçta çıkarı bulunup bulunmadığını henüz belirlememiştir."
+        },
+        {
+          "tag": "p",
+          "text": "Sorun kontrol listelerinin yararsız olması değildir. Bir sayfanın görünümüne odaklanan liste, iddianın gerçekten incelenmesi yerine yüzeysel göstergeleri koyabilir."
+        },
+        {
+          "tag": "p",
+          "text": "Yüzeysel bir işareti esaslı kanıttan ayırmanın yararlı bir yolu, sayfa farklı görünse de sonucun inandırıcı kalıp kalmayacağını sormaktır. Aynı iddia özensiz bir blogda yer alsaydı dayandığı araştırma yine ikna edici olur muydu? Tersine, yanıltıcı bir sonuç şık bir infografikle sunulsaydı değerlendirmemiz değişir miydi? Bu alıştırma sunum biçimini gerekçelendirmeden ayırır. Tersi yöndeki sınırlamayı da ortaya çıkarır: Alışılmadık bir kaynak, gerçekliği ve ilgisi değerlendirilebildiği sürece doğru birincil bilgi içerebilir."
+        },
+        {
+          "tag": "h2",
+          "text": "Araştırmalar neyi gösteriyor?"
+        },
+        {
+          "tag": "p",
+          "text": "Sam Wineburg ve Sarah McGrew, 2019’da yayımlanan karşılaştırmalı çalışmalarında profesyonel doğrulama uzmanlarının, tarihçilerin ve üniversite öğrencilerinin tanımadıkları çevrimiçi materyalleri nasıl değerlendirdiklerini gözlemlediler. Doğrulama uzmanları, yalnızca sitenin kendi sunumuna dayanmak yerine özgün siteyi değerlendirmek için dış kaynaklara başvurma eğilimindeydi. Araştırmacılar bu yaklaşımı yatay okuma olarak adlandırdı."
+        },
+        {
+          "tag": "p",
+          "text": "Joel Breakstone ve meslektaşlarının 2021 tarihli çalışmasında, eş zamansız bir üniversite beslenme dersine kaynak değerlendirme etkinlikleri eklendi. Katılımcıların değerlendirme performansı ilk ve son ölçümler arasında iyileşti ve sonrasında daha fazla öğrenci yatay okuma yöntemini kullandı. Bulgular, alan dersleri içinde doğrulama stratejileri uygulamanın yararlı olabileceğine işaret eder. Bunun her ders veya müdahalede aynı sonucu vereceğini göstermez ve kalıcı gelişimi garanti etmez."
+        },
+        {
+          "tag": "p",
+          "text": "Burada yayıncının itibarı ile belirli bir iddianın incelenmesi arasında ayrım vardır. Genellikle güvenilir bir kurum da hata yapabilir; daha az tanınan bir yayıncı da doğru bir sonucu aktarabilir. Öğrencilerin her iki araştırma düzeyini deneyimlemesi gerekir. Bir alıştırmada internet sitesinin kimliğini ve amacını araştırmaları, ardından bir istatistiğin izini özgün tabloya kadar sürmeleri istenebilir. Önemli olan yalnızca bağlantılar toplamaları değil, söz konusu istatistikle iddia arasındaki ilişkiyi açıklayabilmeleridir."
+        },
+        {
+          "tag": "h2",
+          "text": "Önerim: yalnızca cevabı değil, araştırma sürecini değerlendirmek"
+        },
+        {
+          "tag": "p",
+          "text": "Bilgi okuryazarlığını ayrı bir ders hâline getirmek yerine mevcut derslere kısa doğrulama uygulamaları eklerdim. Tarih öğrencileri tarihsel bir iddianın izini birincil kaynağa kadar sürebilir. Ekonomi öğrencileri istihdamla ilgili bir haberi istatistik kurumunun yöntem açıklamalarıyla karşılaştırabilir. Fen öğrencileri bir makalenin deneye mi, yoksa yalnızca bir yoruma mı atıf yaptığını belirleyebilir."
+        },
+        {
+          "tag": "p",
+          "text": "Her öğrenci kısa bir inceleme kaydı hazırlayacaktır: araştırılan iddia, bulunabilmişse özgün kaynak, bağımsız doğrulama veya karşıt kanıt, ortaya konulabileceklerin sınırları ve güncellenmiş sonuç. Sağlam biçimde gerekçelendirilmiş “kanıt yetersiz” sonucu bir başarısızlık değil, kabul edilebilir bir değerlendirme olmalıdır."
+        },
+        {
+          "tag": "p",
+          "text": "Öğrencilerin özgün bir kaynağı tekrarlanan bilgiden ayırıp ayıramadığını, bilgiyi üreten tarafın çıkarlarını belirleyip belirleyemediğini ve belirsizliği açıklayıp açıklayamadığını değerlendirirdim. Öğretmenler, öğrencilerden başlangıçta katıldıkları bir iddiayla aynı çalışmayı tekrar etmelerini de isteyebilir. Bu, doğrulamayı yalnızca hoşlanmadığımız fikirlere karşı bir silah gibi kullanma eğilimini azaltacaktır. Ayrıntılı öğretim programı ise her yaş grubuna tek biçimin uyacağı varsayımıyla dayatılmak yerine okullarda denenmelidir."
+        },
+        {
+          "tag": "p",
+          "text": "Bir pilot ders, aynı kamusal materyalden farklı değerlendirmelere ulaşan öğrenci gruplarıyla başlayabilir. Öğretmen, kimin hemen doğru sonuca ulaştığını sormak yerine her grubun neyi kontrol ettiğini, neleri gözden kaçırdığını ve anlaşmazlığın hangi bilgilerle çözülebileceğini inceler. Ardından henüz tanımadıkları materyalle yapılacak bir alıştırma, öğrencilerin herhangi bir yönlendirme olmadan bu yaklaşımı aktarıp aktaramadıklarını sınayabilir. Başarılı bir ders, kalıcı bir becerinin oluştuğunun kesin kanıtı olmadığından bu önemlidir. Değerlendirme, öğretmenlere öğrencilerin dürüst hatalarını cezalandırmadan alıştırmaları geliştirme fırsatı da vermelidir."
+        },
+        {
+          "tag": "h2",
+          "text": "Geliştirilmesi gereken etik bir alışkanlık"
+        },
+        {
+          "tag": "p",
+          "text": "Doğrulama, tanımadığımız insanların kişisel bilgilerini toplamak için bir gerekçe olmamalıdır. Öğrenciler, sıradan bir ödevi bir başkasının özel hayatına yönelik incelemeye dönüştürmeden kamusal iddiaları ve yayımlanmış materyalleri araştırabilirler. Amaç bilinçli yurttaşlık ve düşünsel bağımsızlıktır."
+        },
+        {
+          "tag": "p",
+          "text": "Bu öneri İstihbarat Teorisi 2026 kitabımın temel görüşlerinden birini yansıtıyor: bilgi edinmek ve bilginin kanıtsal değerini anlamak temelde farklı faaliyetlerdir. Gelecek kuşaklar her ikisini de öğrenmeli; eğitim yöntemlerimiz ise bu iki faaliyeti birbirine bağlayan akıl yürütmeyi ödüllendirmelidir. İlk yazım Why Intelligence Literacy Matters in the Age of Artificial Intelligence bu geniş kapsamlı sorunu ele alır; burada ise eğitim açısından pratik bir çözüm öneriyorum."
+        },
+        {
+          "tag": "p",
+          "text": "İyi bir bilgi okuryazarlığı değerlendirmesinde, öğrencilerin bir sonucun neden henüz ortaya konulamadığını açıklamaları da başarı sayılmalı mı?"
+        },
+        {
+          "tag": "h2",
+          "text": "Kaynaklar"
+        },
+        {
+          "tag": "p",
+          "text": "Wineburg, S. & McGrew, S. (2019). Lateral Reading and the Nature of Expertise: Reading Less and Learning More When Evaluating Digital Information. Teachers College Record, 121(11). doi:10.1177/016146811912101102."
+        },
+        {
+          "tag": "p",
+          "text": "Breakstone, J., Smith, M., Connors, P., Ortega, T., Kerr, D. & Wineburg, S. (2021). Lateral reading: College students learn to critically evaluate internet sources in an online course. Harvard Kennedy School Misinformation Review, 2(1). doi:10.37016/mr-2020-56."
+        }
+      ]
+    },
+    {
+      "id": 171,
+      "series": "02",
+      "language": "tr",
+      "status": "publish",
+      "published_at": "2026-12-27T06:00:00Z",
+      "canonical": "https://www.cagdasinal.com.tr/it2026-tr-olasiliklarla-dusunmek-iyi-istihbarat-neden-belirsizlikle-baslar/",
+      "slug": "olasiliklarla-dusunmek-iyi-istihbarat-neden-belirsizlikle-baslar",
+      "title": "Olasılıklarla Düşünmek: İyi İstihbarat Neden Belirsizlikle Başlar?",
+      "excerpt": "Bayesçi muhakeme, ön bilgileri yeni kanıtlarla birleştirerek mümkün olanla muhtemel olanı ayırt etmeye yardımcı olur.",
+      "cover": "blog/article-02.webp",
+      "cover_alt": "Ahşap masa üzerinde iki zar, oyun taşları ve açık defter.",
+      "blocks": [
+        {
+          "tag": "p",
+          "text": "Kesinlik insana güven verir. Karar almamızı, görüşlerimizi savunmamızı ve çevremizdeki dünyayı anladığımızı hissetmemizi sağlar. Ancak özellikle elimizdeki kanıtlar eksik olduğunda, kesinlik anlayışımızın önünde bir engele dönüşebilir."
+        },
+        {
+          "tag": "p",
+          "text": "İstihbarat analizindeki en değerli alışkanlıklardan biri her şeyi doğru tahmin edebilmek değil, kanıtlar değiştiğinde değerlendirmemizi gözden geçirebilmektir. Olasılıklı düşünme, yalnızca analistler için değil; okuyan, araştıran ve önemli kararlar alan herkes için bu noktada yararlı hâle gelir."
+        },
+        {
+          "tag": "h2",
+          "text": "Mümkün olan ile muhtemel olan arasındaki fark"
+        },
+        {
+          "tag": "p",
+          "text": "Büyük bir kuruluşun önemli bir değişikliği açıklamak üzere olduğunu ileri süren bir mesaj aldığınızı düşünün. Bu mesaj doğru olabilir, ancak güvenilirliği ileri sürülen değişikliğin kulağa makul gelmesinden daha fazla unsura bağlıdır."
+        },
+        {
+          "tag": "p",
+          "text": "Önceden ne bildiğimizi, kaynağın ne ölçüde güvenilir olduğunu ve başka kanıtların iddiayı destekleyip desteklemediğini değerlendirmeliyiz. Bir şey mümkün olduğu hâlde pek muhtemel olmayabilir. Benzer şekilde, beklentilerimizle çelişen düşük olasılıklı bir açıklama da sırf bu nedenle göz ardı edilmemelidir."
+        },
+        {
+          "tag": "p",
+          "text": "Olasılıklı düşünme, makul görünen her iddiayı eşit güvenilirlikte kabul etmek yerine kanıtların gücünü değerlendirmeye teşvik eder. Makul bir başlangıç tahmini, bağlı kalmak zorunda olduğumuz bir sonuç değil, başlangıç noktasıdır."
+        },
+        {
+          "tag": "p",
+          "text": "Başka bir güçlük de başlangıçta esas aldığımız referans sınıfıyla ilgilidir. Kuruluş olağan yıllık değerlendirmesini açıklıyorsa ilk tahmin, istisnai bir yeniden yapılanmaya ilişkin tahminden farklı olmalıdır. İkisi de mümkündür, ancak farklı olay kategorilerine aittir. Uygunsuz bir referans sınıfı seçmek, yeni kanıtlar incelenmeden önce başlangıç tahminini çarpıtabilir. Bu nedenle dikkatli bir analist, olaya atadığı olasılığın yanı sıra karşılaştırma grubunun veya geçmiş deneyimin neden uygun olduğunu da açıklayabilir."
+        },
+        {
+          "tag": "h2",
+          "text": "Bayesçi akıl yürütme bize ne öğretiyor?"
+        },
+        {
+          "tag": "p",
+          "text": "Bayesçi akıl yürütme, yeni kanıtların mevcut değerlendirmemizi nasıl değiştirebileceğini anlamak için yapılandırılmış bir yol sunar. Bildiklerimize dayanarak bir başlangıç tahmini oluşturur, ilgili bilgiler ortaya çıktığında bu tahmini güncelleriz."
+        },
+        {
+          "tag": "p",
+          "text": "Varsayımsal bir kalite kontrol sistemi ele alalım. Üretilen parçaların yalnızca yüzde biri kusurlu olsun. Bir denetim, kusurlu parçaların yüzde 90’ını tespit ederken kusursuz parçaların yüzde beşini yanlışlıkla işaretlesin. 10.000 parçada yaklaşık 90 gerçek kusur ve 495 kusursuz parça işaretlenecektir."
+        },
+        {
+          "tag": "p",
+          "text": "Dolayısıyla pozitif sonuç, işaretlenen vakaların yüzde 90’ında değil, yaklaşık yüzde 15’inde gerçek bir kusura karşılık gelir."
+        },
+        {
+          "tag": "p",
+          "text": "Bu örnek, ön bilgilerin neden önemli olduğunu gösterir. Gigerenzer ve Hoffrage’ın (1995) araştırması, istatistiksel bilgilerin frekanslarla sunulmasının Bayesçi çıkarımı kolaylaştırabileceğini ortaya koymuştur. Problemi yukarıdaki gibi adetlerle ifade etmek, testin gerçek kusurları tespit etme oranı ile pozitif sonuç sonrasında gerçek kusur bulunma olasılığı arasındaki farkı açıklamaya yardımcı olur."
+        },
+        {
+          "tag": "p",
+          "text": "Sayısal sonuç da örneğin varsayımlarına bağlıdır. Kusurlu parça oranı değişirse test tamamen aynı biçimde çalışsa bile işaretlenen ürünler içindeki gerçek kusurların oranı değişir. Dolayısıyla değerlendirme, olay hakkındaki belirsizlikle olayı tahmin etmekte kullanılan veriler ve model hakkındaki belirsizliği ayırmalıdır. Bildirilen bir istatistik ancak bu koşullar dikkate alındığında anlamlıdır; başka bir ortama mekanik biçimde aktarılmamalıdır."
+        },
+        {
+          "tag": "h2",
+          "text": "Yeni kanıtlar değerlendirmeyi değiştirebilir"
+        },
+        {
+          "tag": "p",
+          "text": "İyi analiz, gözden geçirmeye açık olmalıdır. Bağımsız ek incelemeler bir parçanın kusurlu olduğunu doğrularsa değerlendirmemiz çok daha güçlü hâle gelebilir. Daha ileri incelemeler ilk testin güvenilmez olduğunu gösterirse güvenimiz azalmalıdır."
+        },
+        {
+          "tag": "p",
+          "text": "Bu tutarsızlık değil, sorumlu akıl yürütmedir."
+        },
+        {
+          "tag": "p",
+          "text": "Özellikle faydalı bir soru şudur: Fikrimi ne değiştirebilir? Görüşümüzü değiştirmeye elverişli hiçbir kanıt belirleyemiyorsak, bir sonucu değerlendirmek yerine bir inancı savunuyor olabiliriz."
+        },
+        {
+          "tag": "p",
+          "text": "Her yeni rapor, değerlendirmede tam kapsamlı bir değişiklik yapılmasını gerektirmez. Görünürde bağımsız iki inceleme aynı arızalı ölçüm aygıtına dayanıyorsa uyuşmaları parçanın gerçek durumu hakkında pek az bilgi verebilir. Yeni bir gözlemin kanıtsal katkısı, ana açıklamamız yanlış olsaydı o gözlemi yine bekleyip beklemeyeceğimize de bağlıdır. Bu mantık haberleri veya akademik araştırmaları okurken önemlidir: Görünürdeki doğrulama, alternatif açıklamalarla aynı ölçüde uyumluysa daha az bilgilendiricidir."
+        },
+        {
+          "tag": "h2",
+          "text": "Belirsizliği dürüstçe ifade etmek"
+        },
+        {
+          "tag": "p",
+          "text": "Olasılıklı akıl yürütme, her ifadeye keyfî olarak bir yüzde vermemizi gerektirmez. Bazen eldeki kanıtlar yalnızca muhtemel, düşük olasılıklı veya belirsiz gibi nitel bir değerlendirmeyi destekler."
+        },
+        {
+          "tag": "p",
+          "text": "Önemli olan değerlendirmemize neden ulaştığımızı, ona ne ölçüde güvendiğimizi ve hangi bilgilerin hâlâ eksik olduğunu açıklamaktır. Gerekçeli bir belirsizlik, dayanaksız bir sayısal kesinlikten daha yararlıdır. Mellers ve çalışma arkadaşları (2014), yapılandırılmış bir tahmin turnuvasında olasılık eğitimi, iş birliği ve tahmin yöntemlerinin öngörü performansını nasıl geliştirebildiğini göstermiştir. Buradan çıkarılacak genel ders, muhakemenin bilinçli alıştırmalarla geliştirilebileceğidir."
+        },
+        {
+          "tag": "p",
+          "text": "Bir tahmin ile bir karar arasında ayrıca bir ayrım vardır. Olasılığı düşük ancak ağır sonuçları olan bir olay karşısında önlem almak mantıklı olabilir; olasılığı yüksek bir fayda ise çok büyük bir maliyeti haklı çıkarmayabilir. Olasılık ne beklediğimizi tanımlar; kararlar aynı zamanda olası sonuçların değerine ve mevcut alternatiflere bağlıdır. Bu ayrımı belirtmek, insanların kanıtlar konusunda anlaşmazlığa düşmeden bir eylem konusunda farklı düşünebilmelerini sağlar."
+        },
+        {
+          "tag": "p",
+          "text": "Bu ilkeler, istihbarat analizi, Bayesçi akıl yürütme, teknoloji ve insan muhakemesi arasındaki ilişkiyi ele aldığım İstihbarat Teorisi 2026 kitabımın temel konularındandır."
+        },
+        {
+          "tag": "p",
+          "text": "Sonuçta iyi istihbarat belirsizliği ortadan kaldırmak değil, onun içinde sorumlu biçimde düşünmeyi öğrenmektir."
+        },
+        {
+          "tag": "p",
+          "text": "Yeni kanıtlarla karşılaştıktan sonra yeniden değerlendirdiğiniz bir inanç veya varsayımınız nedir?"
+        },
+        {
+          "tag": "h2",
+          "text": "Akademik kaynaklar"
+        },
+        {
+          "tag": "p",
+          "text": "Gigerenzer, G., & Hoffrage, U. (1995). How to improve Bayesian reasoning without instruction: Frequency formats. Psychological Review, 102(4), 684–704. doi:10.1037/0033-295X.102.4.684"
+        },
+        {
+          "tag": "p",
+          "text": "Mellers, B., et al. (2014). Psychological strategies for winning a geopolitical forecasting tournament. Psychological Science, 25(5), 1106–1115. doi:10.1177/0956797614524255"
+        }
+      ]
+    }
+  ],
+  "as_of": "2026-12-30T00:00:00Z"
+}

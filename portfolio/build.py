@@ -23,6 +23,7 @@ from common import (ACCOUNT, CONTENT, ORIGIN, SNAPSHOT, SRC, STAGE, Rejected,
 from sync_public import validate_snapshot
 from edition_gallery import render_book_gallery
 from edition_gallery.catalogue import load_books
+import blog
 
 GITHUB = f"https://github.com/{ACCOUNT}"
 PERSON_ID, SITE_ID = f"{ORIGIN}/#person", f"{ORIGIN}/#website"
@@ -89,6 +90,7 @@ def head(page: dict, t: dict, facts: dict, assets: dict, jsonld: str) -> str:
         '<link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">',
         f'<link rel="stylesheet" href="{assets["site.css"]}">',
         f'<link rel="stylesheet" href="{assets["edition-gallery.css"]}">',
+        f'<link rel="stylesheet" href="{assets["blog.css"]}">',
         f'<link rel="stylesheet" href="{assets["inal-globe.css"]}">',
         f'<link rel="stylesheet" href="{assets["portfolio-globe.css"]}">',
         '<meta property="og:type" content="profile">',
@@ -110,15 +112,18 @@ def head(page: dict, t: dict, facts: dict, assets: dict, jsonld: str) -> str:
         f'<script type="application/ld+json">{jsonld}</script>',
         f'<script src="{assets["site.js"]}" defer></script>',
         f'<script src="{assets["edition-gallery.js"]}" defer></script>',
+        f'<script src="{assets["blog.js"]}" defer></script>',
         *(f'<script src="{assets[name]}" defer></script>' for name in ("globe-vendor.js", "globe-atlas.js", "inal-globe.js", "portfolio-globe.js")),
     ]
     return "\n".join(rows)
 
 
-def masthead(page: dict, t: dict, facts: dict) -> str:
-    nav = "".join(f'<li><a href="#{k}">{h(v)}</a></li>' for k, v in t["nav"].items())
+def masthead(page: dict, t: dict, facts: dict, subpage: bool = False) -> str:
+    prefix = f"/{page['path']}" if subpage else ""
+    nav = "".join(f'<li><a href="{prefix}#{k}">{h(v)}</a></li>' for k, v in t["nav"].items())
+    nav += f'<li><a href="{blog.blog_index(page)}">{h(blog.COPY[page["key"]]["nav"])}</a></li>'
     locales = "".join(
-        f'<li><a href="/{o["path"]}" lang="{o["lang"]}" hreflang="{o["lang"]}"'
+        f'<li><a href="/{o["path"]}{"blog/" if subpage else ""}" lang="{o["lang"]}" hreflang="{o["lang"]}"'
         f'{" aria-current=" + chr(34) + "page" + chr(34) if o is page else ""}>{o["autonym"]}</a></li>'
         for o in facts["locales"])
     label, langs = h(t["ui"]["nav_label"]), h(t["ui"]["languages"])
@@ -332,13 +337,12 @@ def modified(facts: dict, snap: dict) -> str:
 
 
 def sitemap(facts: dict, snap: dict) -> str:
-    alternates = "".join(
-        f'\n    <xhtml:link rel="alternate" hreflang="{lang}" href="{ORIGIN}/{path}"/>'
-        for lang, path in [(o["lang"], o["path"]) for o in facts["locales"]] + [("x-default", "")])
-    urls = "".join(f"\n  <url>\n    <loc>{ORIGIN}/{o['path']}</loc>\n    <lastmod>{modified(facts, snap)}</lastmod>"
-                   f"{alternates}\n  </url>" for o in facts["locales"])
-    return ('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" '
-            f'xmlns:xhtml="http://www.w3.org/1999/xhtml">{urls}\n</urlset>\n')
+    urls = []
+    for suffix in ("", "blog/"):
+        alternates = "".join(f'\n    <xhtml:link rel="alternate" hreflang="{lang}" href="{ORIGIN}/{path}{suffix}"/>'
+            for lang, path in [(o["lang"],o["path"]) for o in facts["locales"]]+[("x-default", "")])
+        urls.extend(f"\n  <url>\n    <loc>{ORIGIN}/{o['path']}{suffix}</loc>\n    <lastmod>{modified(facts,snap)}</lastmod>{alternates}\n  </url>" for o in facts["locales"])
+    return ('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">'+"".join(urls)+'\n</urlset>\n')
 
 
 # --- assembly and checks ----------------------------------------------------------
@@ -351,17 +355,28 @@ def render_site(snap: dict, content: Path = CONTENT, src: Path = SRC) -> dict[st
     files.update({f"assets/{p.relative_to(src / 'assets').as_posix()}": p.read_bytes() for p in sorted((src / "assets").rglob("*")) if p.is_file()})
     # A content hash in the query stops a cached stylesheet from meeting newer HTML.
     assets = {k.removeprefix("assets/"): f"/{k}?v={hashlib.sha256(v).hexdigest()[:8]}" for k, v in files.items()}
+    articles = blog.load_articles(content, assets)
     for page in facts["locales"]:
         t = load_json(content / f"{page['key']}.json")
         body = "\n".join([
             hero(t, facts, assets), render_book_gallery(page["lang"], editions=snap.get("books")), projects(page, t, facts, snap), repositories(page, t, facts, snap),
             research(t), publications(t, facts, snap),
-            practice(t, facts), discovery(t, facts, assets)])
+            practice(t, facts), discovery(t, facts, assets), blog.carousel(page, articles, assets)])
         html = (f'<!doctype html>\n<html lang="{page["lang"]}">\n<head>\n'
                 f"{head(page, t, facts, assets, structured_data(page, t, facts, snap))}\n</head>\n<body>\n"
                 f'<a class="skip" href="#main">{h(t["ui"]["skip"])}</a>\n{masthead(page, t, facts)}\n'
                 f'<main id="main" tabindex="-1">\n{body}\n</main>\n{footer(page, t, facts, snap)}\n</body>\n</html>\n')
         files[f"{page['path']}index.html"] = html.encode("utf-8")
+    def blog_document(page, t, body, article=None):
+        return (f'<!doctype html>\n<html lang="{page["lang"]}">\n<head>\n'+blog.blog_head(page,articles,assets,facts,article)+
+            f'\n</head>\n<body>\n<a class="skip" href="#main">{h(t["ui"]["skip"])}</a>\n{masthead(page,t,facts,True)}\n<main id="main" tabindex="-1">{body}</main>\n{footer(page,t,facts,snap)}\n</body>\n</html>\n').encode("utf-8")
+    for page in facts["locales"]:
+        t=load_json(content / f"{page['key']}.json")
+        files[blog.blog_index(page).lstrip("/")+"index.html"]=blog_document(page,t,blog.index_body(page,articles,assets))
+    for article in articles:
+        page=next(p for p in facts["locales"] if p["key"]==article["language"])
+        t=load_json(content / f"{page['key']}.json")
+        files[blog.article_path(article).lstrip("/")+"index.html"]=blog_document(page,t,blog.article_body(page,article,articles,assets,facts["person"]["name"]),article)
     files["sitemap.xml"] = sitemap(facts, snap).encode("utf-8")
     check_site(files, facts)
     return files
@@ -402,8 +417,7 @@ def check_site(files: dict[str, bytes], facts: dict) -> None:
     for rel in files:
         if is_protected(rel):
             raise Rejected(f"generated a protected path: {rel}")
-    for page in facts["locales"]:
-        rel = f"{page['path']}index.html"
+    for rel in (x for x in files if x.endswith(".html")):
         audit = _Audit()
         audit.feed(files[rel].decode("utf-8"))
         audit.close()

@@ -14,6 +14,7 @@ from pathlib import Path
 
 import tests  # noqa: F401
 import build
+import blog
 import derive_globe
 from common import CONTENT, HERE, ORIGIN, SNAPSHOT, SRC, STAGE, Rejected, is_protected, load_json, write_stage
 
@@ -38,7 +39,9 @@ def graph(html):
 class Output(unittest.TestCase):
     def test_complete_file_set(self):
         self.assertEqual({k for k in FILES if not k.startswith("assets/")},
-                         {"index.html", "tr/index.html", "zh-hans/index.html", "es/index.html", "ko/index.html", "sitemap.xml"})
+                         ({"index.html", "tr/index.html", "zh-hans/index.html", "es/index.html", "ko/index.html", "sitemap.xml"}
+                         | {blog.blog_index(o).lstrip("/")+"index.html" for o in FACTS["locales"]}
+                         | {blog.article_path(a).lstrip("/")+"index.html" for a in load_json(CONTENT/"blog.json")["articles"]}))
 
     def test_shipped_site_matches_the_source(self):
         self.assertEqual({p.relative_to(STAGE).as_posix(): p.read_bytes() for p in STAGE.rglob("*") if p.is_file()}, LIVE_FILES)
@@ -129,7 +132,7 @@ class Localisation(unittest.TestCase):
     def test_sitemap(self):
         ns = {"s": "http://www.sitemaps.org/schemas/sitemap/0.9", "x": "http://www.w3.org/1999/xhtml"}
         urls = ET.fromstring(FILES["sitemap.xml"]).findall("s:url", ns)
-        self.assertEqual([u.find("s:loc", ns).text for u in urls], [f"{ORIGIN}/{o['path']}" for o in FACTS["locales"]])
+        self.assertEqual([u.find("s:loc", ns).text for u in urls], [f"{ORIGIN}/{o['path']}{suffix}" for suffix in ("", "blog/") for o in FACTS["locales"]])
         self.assertTrue(all(len(u.findall("x:link", ns)) == 6 for u in urls))
 
 

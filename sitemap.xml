@@ -50,4 +50,54 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://cagdasinalaof.github.io/ko/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://cagdasinalaof.github.io/"/>
   </url>
+  <url>
+    <loc>https://cagdasinalaof.github.io/blog/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://cagdasinalaof.github.io/blog/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://cagdasinalaof.github.io/tr/blog/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://cagdasinalaof.github.io/zh-hans/blog/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://cagdasinalaof.github.io/es/blog/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://cagdasinalaof.github.io/ko/blog/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cagdasinalaof.github.io/blog/"/>
+  </url>
+  <url>
+    <loc>https://cagdasinalaof.github.io/tr/blog/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://cagdasinalaof.github.io/blog/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://cagdasinalaof.github.io/tr/blog/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://cagdasinalaof.github.io/zh-hans/blog/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://cagdasinalaof.github.io/es/blog/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://cagdasinalaof.github.io/ko/blog/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cagdasinalaof.github.io/blog/"/>
+  </url>
+  <url>
+    <loc>https://cagdasinalaof.github.io/zh-hans/blog/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://cagdasinalaof.github.io/blog/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://cagdasinalaof.github.io/tr/blog/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://cagdasinalaof.github.io/zh-hans/blog/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://cagdasinalaof.github.io/es/blog/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://cagdasinalaof.github.io/ko/blog/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cagdasinalaof.github.io/blog/"/>
+  </url>
+  <url>
+    <loc>https://cagdasinalaof.github.io/es/blog/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://cagdasinalaof.github.io/blog/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://cagdasinalaof.github.io/tr/blog/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://cagdasinalaof.github.io/zh-hans/blog/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://cagdasinalaof.github.io/es/blog/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://cagdasinalaof.github.io/ko/blog/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cagdasinalaof.github.io/blog/"/>
+  </url>
+  <url>
+    <loc>https://cagdasinalaof.github.io/ko/blog/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://cagdasinalaof.github.io/blog/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://cagdasinalaof.github.io/tr/blog/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://cagdasinalaof.github.io/zh-hans/blog/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://cagdasinalaof.github.io/es/blog/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://cagdasinalaof.github.io/ko/blog/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cagdasinalaof.github.io/blog/"/>
+  </url>
 </urlset>
