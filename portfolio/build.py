@@ -133,6 +133,32 @@ def masthead(page: dict, t: dict, facts: dict) -> str:
 </div></header>"""
 
 
+def globe_shell(t: dict, assets: dict) -> str:
+    """Reserve the same layout as INALGlobe.mount before JavaScript arrives."""
+    x = t["hero"]
+    locale = x["globe_locale"]
+    c = load_json(CONTENT / "globe-labels.json")[locale]
+    cities = (
+        ("İzmir", "Türkiye"), ("İstanbul", "Türkiye"), ("Seoul", "Republic of Korea"),
+        ("London", "United Kingdom"), ("Paris", "France"), ("Singapore", "Singapore"),
+    )
+    buttons = "".join(
+        f'<button type="button" class="ig-location" aria-pressed="{str(i == 0).lower()}" disabled>'
+        f'<span class="ig-location-dot"></span><span class="ig-location-text">'
+        f'<span class="ig-location-name">{h(city)}</span><span class="ig-location-country">{h(country)}</span></span>'
+        f'<span class="ig-arrow">↗</span></button>'
+        for i, (city, country) in enumerate(cities)
+    )
+    return f"""<div id="portfolio-globe" class="inal-globe" data-locale="{h(locale)}" aria-label="{h(x['alt'])}">
+<section class="ig-visual"><div class="ig-visual-head"><span class="ig-chip">{h(c[3])}</span><span class="ig-mini-status is-paused">{h(c[5])}</span></div>
+<div class="ig-viewport"><img src="{assets['portfolio-globe-poster.svg']}" width="620" height="620" alt="{h(x['alt'])}"></div>
+<div class="ig-controls"><span class="ig-controls-info">{h(c[6])}</span><button type="button" class="ig-btn" aria-pressed="false" disabled>{h(c[8])}</button><button type="button" class="ig-btn ig-secondary" disabled>{h(c[9])}</button></div>
+<div class="ig-current"><span class="ig-current-label">İzmir</span><span class="ig-current-country">Türkiye</span></div></section>
+<section class="ig-detail"><p class="ig-eyebrow">{h(c[0])}</p><h2 class="ig-title">{h(c[1])}</h2><p class="ig-intro">{h(c[2])}</p>
+<div class="ig-list-head"><span>{h(c[10])}</span><span class="ig-count">06 {h(c[11])}</span></div>
+<div class="ig-list" aria-label="{h(c[12])}">{buttons}</div><div class="ig-location-detail"></div></section></div>"""
+
+
 def hero(t: dict, facts: dict, assets: dict) -> str:
     who, x = facts["person"]["links"], t["hero"]
     links = "".join(f"<li>{link(who[k], t['links'][k], ' rel=' + chr(34) + 'me' + chr(34))}</li>"
@@ -141,7 +167,7 @@ def hero(t: dict, facts: dict, assets: dict) -> str:
 <div class="hero-head"><p class="eyebrow">{tx(x['eyebrow'])}</p>
 <h1 id="top"><b>{h(facts['person']['name'])} —</b> <span>{tx(x['tagline'])}</span></h1></div>
 <figure class="figure"><div class="frame"><i></i><i></i>
-<div id="portfolio-globe" data-locale="{h(t['hero']['globe_locale'])}" aria-label="{h(x['alt'])}"><img src="{assets['portfolio-globe-poster.svg']}" width="620" height="620" alt="{h(x['alt'])}"></div></div>
+{globe_shell(t, assets)}</div>
 <figcaption>{tx(x['caption'])}</figcaption></figure>
 <div class="hero-body"><p class="thesis">{tx(x['thesis'])}</p><ul class="links">{links}</ul></div>
 </section>"""

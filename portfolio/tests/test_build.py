@@ -221,7 +221,11 @@ class Globe(unittest.TestCase):
             img = re.search(r'<img src="/assets/portfolio-globe-poster.svg[^"]*"[^>]+>', html)[0]
             self.assertIn('width="620" height="620"', img)
             self.assertIn('alt="', img)
-            self.assertRegex(html, r'<div id="portfolio-globe" data-locale="[^"]+" aria-label="[^"]+">')
+            self.assertIn('<section class="ig-visual">', html)
+            self.assertEqual(html.count('class="ig-location" aria-pressed='), 6)
+            self.assertEqual(len(re.findall(r'class="ig-location" aria-pressed="[^"]+" disabled', html)), 6)
+            self.assertIn('<section class="ig-detail">', html)
+            self.assertRegex(html, r'<div id="portfolio-globe" class="inal-globe" data-locale="[^"]+" aria-label="[^"]+">')
             self.assertNotRegex(html, r'src="/assets/profile-globe-detail')
             for name in ("globe-vendor.js", "globe-atlas.js", "inal-globe.js", "portfolio-globe.js"):
                 self.assertRegex(html, r'<script src="/assets/' + re.escape(name) + r'\?v=[0-9a-f]{8}" defer>')

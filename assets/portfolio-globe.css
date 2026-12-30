@@ -17,7 +17,12 @@
 #portfolio-globe .ig-current{padding-top:8px}
 #portfolio-globe .ig-mini-status,#portfolio-globe .ig-chip{font-size:.63rem;letter-spacing:0}
 #portfolio-globe .ig-chip{padding:5px 8px}
-#portfolio-globe .ig-viewport svg{width:100%;aspect-ratio:1;max-width:620px}
+#portfolio-globe .ig-viewport svg,#portfolio-globe .ig-viewport img{width:100%;aspect-ratio:1;max-width:620px}
 #portfolio-globe .ig-current-label{font-size:.9rem}
 #portfolio-globe .ig-current-country{font-size:.72rem}
 @media (max-width:480px){#portfolio-globe .ig-visual,#portfolio-globe .ig-detail{padding:9px}#portfolio-globe .ig-location{min-height:44px}#portfolio-globe .ig-controls{gap:5px}#portfolio-globe .ig-btn{font-size:.68rem}#portfolio-globe .ig-current{gap:6px}}
+
+/* Static shell reserves identical space before the interactive module mounts. */
+#portfolio-globe .ig-viewport img{display:block;height:auto}
+#portfolio-globe .ig-visual-head{min-height:28px}
+#portfolio-globe .ig-controls{min-height:56px}
