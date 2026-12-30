@@ -27,6 +27,28 @@
         "identifier": "https://cagdasinalaof.github.io/",
         "displayName": "Çağdaş İNAL"
       }
+    },
+    {
+      "identifier": "urn:air:cagdasinalaof.github.io:bibliographic-verification-lab:skill",
+      "displayName": "Bibliographic Verification Lab – evidence interpretation guide",
+      "type": "application/agent-skills+md",
+      "url": "https://cagdasinalaof.github.io/skills/bibliographic-verification-lab/SKILL.md",
+      "description": "Read-only guidance to interpret public fictional bibliographic verification research, its independent reference labels, model agreement and limitations. Does not grant access to private cases or inference.",
+      "representativeQueries": [
+        "What does MATCH, REVIEW or CONFLICT mean in BVL?",
+        "How can model agreement differ from correctness?",
+        "Where is the published aggregate research evidence?"
+      ],
+      "tags": [
+        "bibliographic-verification",
+        "research",
+        "model-evaluation",
+        "independent-evidence"
+      ],
+      "publisher": {
+        "identifier": "https://cagdasinalaof.github.io/",
+        "displayName": "Çağdaş İNAL"
+      }
     }
   ]
 }
