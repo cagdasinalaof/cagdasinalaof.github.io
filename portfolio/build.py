@@ -24,6 +24,7 @@ from sync_public import validate_snapshot
 from edition_gallery import render_book_gallery
 from edition_gallery.catalogue import load_books
 import blog
+import profile_sections
 
 GITHUB = f"https://github.com/{ACCOUNT}"
 PERSON_ID, SITE_ID = f"{ORIGIN}/#person", f"{ORIGIN}/#website"
@@ -120,7 +121,7 @@ def head(page: dict, t: dict, facts: dict, assets: dict, jsonld: str) -> str:
 
 def masthead(page: dict, t: dict, facts: dict, subpage: bool = False) -> str:
     prefix = f"/{page['path']}" if subpage else ""
-    nav = "".join(f'<li><a href="{prefix}#{k}">{h(v)}</a></li>' for k, v in t["nav"].items())
+    nav = "".join(f'<li><a href="{prefix}#{k}">{h(v)}</a></li>' for k, v in [*profile_sections.navigation(page), *t["nav"].items()])
     nav += f'<li><a href="{blog.blog_index(page)}">{h(blog.COPY[page["key"]]["nav"])}</a></li>'
     locales = "".join(
         f'<li><a href="/{o["path"]}{"blog/" if subpage else ""}" lang="{o["lang"]}" hreflang="{o["lang"]}"'
@@ -221,10 +222,8 @@ def repositories(page: dict, t: dict, facts: dict, snap: dict) -> str:
             flags.append(h(r["updated"]).replace("{date}", f'<time datetime="{day}">{day}</time>'))
         rows.append(f'<li><a class="mono repo" href="{GITHUB}/{name}">{h(name)}</a><p>{text}{tag}</p>'
                     + (f'<p class="mono meta">{", ".join(flags)}</p>' if flags else "") + "</li>")
-    bio = snap["profile"]["bio"]
-    bio_html = f'<p class="note"><b>{tx(r["bio"])}</b><br>{en(bio, page)}</p>' if bio else ""
     return f"""<section id="repositories" class="section wrap split" aria-labelledby="h-repos">
-<div><h2 id="h-repos">{tx(r['title'])}</h2><p>{tx(r['intro'])}</p>{bio_html}</div>
+<div><h2 id="h-repos">{tx(r['title'])}</h2><p>{tx(r['intro'])}</p></div>
 <details class="repo-disclosure"><summary>{tx(r['title'])}<span class="repo-count mono">{len(rows)}</span></summary><div class="repo-scroll" tabindex="0" role="region" aria-label="{h(r['title'])}"><ul class="rows repos">{''.join(rows)}</ul></div></details></section>"""
 
 
@@ -359,9 +358,9 @@ def render_site(snap: dict, content: Path = CONTENT, src: Path = SRC) -> dict[st
     for page in facts["locales"]:
         t = load_json(content / f"{page['key']}.json")
         body = "\n".join([
-            hero(t, facts, assets), render_book_gallery(page["lang"], editions=snap.get("books")), projects(page, t, facts, snap), repositories(page, t, facts, snap),
+            hero(t, facts, assets), render_book_gallery(page["lang"], editions=snap.get("books")), profile_sections.about(page, snap), projects(page, t, facts, snap), repositories(page, t, facts, snap),
             research(t), publications(t, facts, snap),
-            practice(t, facts), discovery(t, facts, assets), blog.carousel(page, articles, assets)])
+            practice(t, facts), profile_sections.resources(page, facts, snap), discovery(t, facts, assets), blog.carousel(page, articles, assets)])
         html = (f'<!doctype html>\n<html lang="{page["lang"]}">\n<head>\n'
                 f"{head(page, t, facts, assets, structured_data(page, t, facts, snap))}\n</head>\n<body>\n"
                 f'<a class="skip" href="#main">{h(t["ui"]["skip"])}</a>\n{masthead(page, t, facts)}\n'
