@@ -1,0 +1,32 @@
+{
+  "specVersion": "0.91",
+  "host": {
+    "displayName": "Çağdaş İNAL – Public Project Documentation",
+    "identifier": "https://cagdasinalaof.github.io/",
+    "documentationUrl": "https://cagdasinalaof.github.io/"
+  },
+  "entries": [
+    {
+      "identifier": "urn:air:cagdasinalaof.github.io:local-release-check:skill",
+      "displayName": "Local Release Check – release verification guidance",
+      "type": "application/agent-skills+md",
+      "url": "https://cagdasinalaof.github.io/skills/local-release-check/SKILL.md",
+      "description": "Read-only guidance for using the published Local Release Check CLI to package and verify authorised prepared release files, interpret actual evidence and avoid unsupported quality claims. Does not grant execution or publication permission.",
+      "representativeQueries": [
+        "How do I check and verify a prepared release locally?",
+        "Which platforms have tested Local Release Check?",
+        "Where can I find the installation and release evidence?"
+      ],
+      "tags": [
+        "release-engineering",
+        "documentation",
+        "release-verification",
+        "python"
+      ],
+      "publisher": {
+        "identifier": "https://cagdasinalaof.github.io/",
+        "displayName": "Çağdaş İNAL"
+      }
+    }
+  ]
+}

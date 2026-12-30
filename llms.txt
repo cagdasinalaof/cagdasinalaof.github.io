@@ -1,0 +1,13 @@
+# Çağdaş İNAL — Public Project Documentation
+
+> A directory of public open-source project documentation and research resources from Çağdaş İNAL. No private records or executable agent interfaces are included.
+
+## Open-source projects
+- [Local Release Check](https://cagdasinalaof.github.io/local-release-check/): local release checks, packaging, SHA-256 verification and published test evidence.
+- [Local Release Check LLM guide](https://cagdasinalaof.github.io/local-release-check/llms.txt): scope, installation, languages, evidence and limitations.
+- [Bibliographic Verification Lab repository](https://github.com/cagdasinalaof/bibliographic-verification-lab): civilian fictional bibliographic evidence research.
+- [Bibliographic Verification Lab prototype](https://huggingface.co/spaces/cagdasinal/bibliographic-verification-demo): public early-stage interactive prototype.
+
+## Discovery
+- [Agentic Resource Discovery catalogue](https://cagdasinalaof.github.io/.well-known/ard.json): read-only public documentation references.
+- [Author website](https://www.cagdasinal.com.tr/).
