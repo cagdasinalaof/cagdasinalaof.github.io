@@ -89,7 +89,7 @@ class Output(unittest.TestCase):
             self.assertNotRegex(FILES[name].decode(), r"https?:|//[a-z]|@import|url\(|fetch\(|XMLHttp|cookie|localStorage|text-transform")
         for html in PAGES.values():
             self.assertIn("default-src 'none'", html)
-            self.assertNotRegex(html, r"<iframe|<form|onerror=|preconnect|dns-prefetch")
+            self.assertNotRegex(html, r"<iframe|onerror=|preconnect|dns-prefetch")
 
     def test_no_placeholder_or_address(self):
         for key, html in PAGES.items():

@@ -25,11 +25,12 @@ from edition_gallery import render_book_gallery
 from edition_gallery.catalogue import load_books
 import blog
 import profile_sections
+import contact
 
 GITHUB = f"https://github.com/{ACCOUNT}"
 PERSON_ID, SITE_ID = f"{ORIGIN}/#person", f"{ORIGIN}/#website"
 CSP = ("default-src 'none'; img-src 'self'; style-src 'self'; script-src 'self'; "
-       "base-uri 'none'; form-action 'none'")
+       "base-uri 'none'; form-action 'none'; connect-src https://www.cagdasinal.com.tr/wp-json/portfolio-contact/v1/message")
 
 
 def h(value: object) -> str:
@@ -92,6 +93,7 @@ def head(page: dict, t: dict, facts: dict, assets: dict, jsonld: str) -> str:
         f'<link rel="stylesheet" href="{assets["site.css"]}">',
         f'<link rel="stylesheet" href="{assets["edition-gallery.css"]}">',
         f'<link rel="stylesheet" href="{assets["blog.css"]}">',
+        f'<link rel="stylesheet" href="{assets["portfolio-contact.css"]}">',
         f'<link rel="stylesheet" href="{assets["inal-globe.css"]}">',
         f'<link rel="stylesheet" href="{assets["portfolio-globe.css"]}">',
         '<meta property="og:type" content="profile">',
@@ -114,6 +116,7 @@ def head(page: dict, t: dict, facts: dict, assets: dict, jsonld: str) -> str:
         f'<script src="{assets["site.js"]}" defer></script>',
         f'<script src="{assets["edition-gallery.js"]}" defer></script>',
         f'<script src="{assets["blog.js"]}" defer></script>',
+        f'<script src="{assets["portfolio-contact.js"]}" defer></script>',
         *(f'<script src="{assets[name]}" defer></script>' for name in ("globe-vendor.js", "globe-atlas.js", "inal-globe.js", "portfolio-globe.js")),
     ]
     return "\n".join(rows)
@@ -268,7 +271,7 @@ def practice(t: dict, facts: dict) -> str:
 <div class="grid three">{eco}</div></section>"""
 
 
-def discovery(t: dict, facts: dict, assets: dict) -> str:
+def discovery(t: dict, facts: dict, assets: dict, locale: str) -> str:
     d = t["discovery"]
     def parts(path):  # a long address may wrap after a slash, never inside a name
         return "<wbr>".join(f'<span class="nb">{h(s)}</span>' for s in re.findall(r"[^/]*/|[^/]+$", path))
@@ -276,7 +279,7 @@ def discovery(t: dict, facts: dict, assets: dict) -> str:
                    for key, path in facts["discovery"])
     return f"""<section id="discovery" class="section wrap" aria-labelledby="h-discovery">
 <div class="discovery-heading"><h2 id="h-discovery">{tx(d['title'])}</h2><p>{tx(d['intro'])}</p></div>
-<div class="discovery-layout"><figure class="discovery-globe"><div class="frame"><i></i><i></i>{globe_shell(t, assets)}</div><figcaption>{tx(t['hero']['caption'])}</figcaption></figure><ul class="discovery-cells">{rows}</ul></div></section>"""
+<div class="discovery-layout"><figure class="discovery-globe"><div class="frame"><i></i><i></i>{globe_shell(t, assets)}</div><figcaption>{tx(t['hero']['caption'])}</figcaption></figure><div class="discovery-right"><ul class="discovery-cells">{rows}</ul>{contact.render(locale)}</div></div></section>"""
 
 
 def footer(page: dict, t: dict, facts: dict, snap: dict) -> str:
@@ -360,7 +363,7 @@ def render_site(snap: dict, content: Path = CONTENT, src: Path = SRC) -> dict[st
         body = "\n".join([
             hero(t, facts, assets), render_book_gallery(page["lang"], editions=snap.get("books")), profile_sections.about(page, snap), projects(page, t, facts, snap), repositories(page, t, facts, snap),
             research(t), publications(t, facts, snap),
-            practice(t, facts), profile_sections.resources(page, facts, snap), discovery(t, facts, assets), blog.carousel(page, articles, assets)])
+            practice(t, facts), profile_sections.resources(page, facts, snap), discovery(t, facts, assets, page["key"]), blog.carousel(page, articles, assets)])
         html = (f'<!doctype html>\n<html lang="{page["lang"]}">\n<head>\n'
                 f"{head(page, t, facts, assets, structured_data(page, t, facts, snap))}\n</head>\n<body>\n"
                 f'<a class="skip" href="#main">{h(t["ui"]["skip"])}</a>\n{masthead(page, t, facts)}\n'
@@ -382,7 +385,7 @@ def render_site(snap: dict, content: Path = CONTENT, src: Path = SRC) -> dict[st
 
 
 class _Audit(HTMLParser):
-    VOID = {"meta", "link", "img", "br", "wbr"}
+    VOID = {"meta", "link", "img", "br", "wbr", "input"}
 
     def __init__(self):
         super().__init__(convert_charrefs=True)

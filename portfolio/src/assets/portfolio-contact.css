@@ -1,0 +1,32 @@
+.discovery-right{min-width:0;display:grid;gap:14px;align-content:start}
+.portfolio-contact{min-width:0;border:1px solid #a5d8ea;background:#eaf8fc;color:#123745;padding:16px;border-radius:10px}
+.portfolio-contact h3{color:inherit;font-size:1rem;margin:0 0 3px}
+.portfolio-contact .contact-intro{font-size:.8125rem;margin:0 0 10px;color:#365661}
+.portfolio-contact form,.portfolio-contact fieldset{border:0;padding:0;margin:0;min-width:0}
+.portfolio-contact fieldset{display:grid;gap:9px}
+.contact-field{display:grid;gap:3px;min-width:0}
+.contact-field label{font-size:.75rem;line-height:1.25;font-weight:650}
+.contact-field input,.contact-field textarea{box-sizing:border-box;width:100%;min-width:0;border:1px solid #85b2c2;border-radius:5px;background:#fff;color:#123745;font:inherit;font-size:1rem;padding:7px 9px;line-height:1.3}
+.contact-field input{min-height:44px}
+.contact-field textarea{min-height:84px;resize:vertical}
+.contact-field input:focus-visible,.contact-field textarea:focus-visible,.contact-actions button:focus-visible,.portfolio-contact a:focus-visible{outline:2px solid #005777;outline-offset:2px}
+.contact-row{display:grid;gap:9px;min-width:0}
+.contact-trap{display:none}
+.contact-actions{display:flex;align-items:center;flex-wrap:wrap;gap:9px 14px}
+.contact-actions button{min-height:44px;border:1px solid #14617c;border-radius:6px;background:#176784;color:#fff;padding:9px 17px;font:inherit;font-size:.875rem;font-weight:700;cursor:pointer}
+.contact-actions button:disabled{cursor:default;opacity:.7}
+.portfolio-contact a{color:#075677;text-decoration:underline;text-underline-offset:.15em;font-size:.75rem}
+.contact-privacy{font-size:.75rem;line-height:1.35;margin:9px 0 0;color:#365661;overflow-wrap:anywhere}
+#contact-status{font-size:.8125rem;line-height:1.35;min-block-size:2.75em;margin:6px 0 0;color:#123745;overflow-wrap:anywhere}
+#contact-status[data-state="error"]{color:#8a2424}
+@media(min-width:600px){.contact-row{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+@media(prefers-color-scheme:dark){
+.portfolio-contact{background:#172d37;border-color:#376d80;color:#ebf9fc}
+.portfolio-contact .contact-intro,.contact-privacy{color:#bdd7e1}
+.contact-field input,.contact-field textarea{background:#10232c;border-color:#679aa9;color:#effbff}
+.contact-actions button{background:#a7e0f4;color:#0e3546;border-color:#a7e0f4}
+.portfolio-contact a{color:#b2e8fb}
+.contact-field input:focus-visible,.contact-field textarea:focus-visible,.contact-actions button:focus-visible,.portfolio-contact a:focus-visible{outline-color:#b2e8fb}
+#contact-status{color:#ebf9fc}
+#contact-status[data-state="error"]{color:#ffc1bd}
+}
