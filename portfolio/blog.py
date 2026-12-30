@@ -14,6 +14,12 @@ COPY = {
  'ko': {'nav':'블로그','latest':'최신 글','intro':'정보 문해력, 증거 및 인간 판단에 관한 글입니다.','archive':'모든 글','archive_intro':'영어와 튀르키예어 원문으로 출판된 글입니다.','previous':'이전 글','next':'다음 글','pause':'자동 전환 일시 정지','play':'자동 전환 재개','read':'글 읽기','english':'영어','turkish':'튀르키예어','fallback':'현재 글은 영어와 튀르키예어로 제공됩니다.','original':'저자 웹사이트의 원문','alternative':'튀르키예어로 읽기','disclosure':'이 글은 인공지능의 글쓰기 지원을 받아 작성되었습니다.','back':'글 목록으로 돌아가기','by':'저자','date':'최초 게시일'}}
 
 def e(v): return escape(str(v),quote=True)
+def icon_links(assets):
+    return [
+        f'<link rel="icon" type="image/png" sizes="{size}x{size}" href="{e(assets[f"author-favicon-{size}.png"])}">'
+        for size in (32,48)
+    ] + [f'<link rel="apple-touch-icon" sizes="180x180" href="{e(assets["author-favicon-180.png"])}">']
+
 def blog_index(page): return f"/{page['path']}blog/"
 def article_path(a): return f"/{'tr/' if a['language']=='tr' else ''}blog/{a['slug']}/"
 def date(s):
@@ -65,7 +71,7 @@ def card(a,page,articles,assets,heading="h3"):
             f'<div class="blog-links"><a href="{e(path)}">{e(t["read"])}</a>{alt}</div></div></li>')
 
 def carousel(page,articles,assets):
-    t=COPY[page['key']]; cards=''.join(card(a,page,articles,assets) for a in select_articles(page,articles))
+    t=COPY[page['key']]; cards=''.join(card(a,page,articles,assets) for a in select_articles(page,articles)[:6])
     return (f'<section id="blog" class="section wrap blog-section" aria-labelledby="h-blog"><div class="blog-heading"><div><h2 id="h-blog">{e(t["latest"])}</h2><p>{e(t["intro"])}</p>'
             + (f'<p class="blog-note">{e(t["fallback"])}</p>' if page['key'] not in ('en','tr') else '') +
             f'</div><a href="{e(blog_index(page))}">{e(t["archive"])}</a></div>'
@@ -98,5 +104,5 @@ def blog_head(page,articles,assets,facts,a=None):
         alternates=[(x['lang'],ORIGIN+blog_index(x)) for x in facts['locales']]+[('x-default',ORIGIN+'/blog/')]
         schema={'@context':'https://schema.org','@type':'CollectionPage','name':title,'description':desc,'url':local,'inLanguage':page['lang'],'mainEntity':{'@type':'ItemList','itemListElement':[{'@type':'ListItem','position':i,'url':ORIGIN+article_path(x),'name':x['title']} for i,x in enumerate(select_articles(page,articles),1)]}}
     js=json.dumps(schema,ensure_ascii=False,separators=(',',':')).replace('<','\\u003c').replace('>','\\u003e').replace('&','\\u0026')
-    rows=['<meta charset="utf-8">','<meta name="viewport" content="width=device-width, initial-scale=1">',"<meta http-equiv=\"Content-Security-Policy\" content=\"default-src 'none'; img-src 'self'; style-src 'self'; script-src 'self'; base-uri 'none'; form-action 'none'\">",f'<title>{e(title)}</title>',f'<meta name="description" content="{e(desc)}">',f'<meta name="author" content="{e(author)}">','<meta name="color-scheme" content="light dark">','<meta name="theme-color" content="#F8F8F6" media="(prefers-color-scheme: light)">','<meta name="theme-color" content="#0B0D10" media="(prefers-color-scheme: dark)">',f'<link rel="canonical" href="{e(canonical)}">',*(f'<link rel="alternate" hreflang="{e(lang)}" href="{e(url)}">' for lang,url in alternates),'<link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">',f'<link rel="stylesheet" href="{e(assets["site.css"])}">',f'<link rel="stylesheet" href="{e(assets["blog.css"])}">',f'<meta property="og:type" content="{"article" if a else "website"}">',f'<meta property="og:title" content="{e(title)}">',f'<meta property="og:description" content="{e(desc)}">',f'<meta property="og:url" content="{e(canonical)}">',f'<meta property="og:locale" content="{e(page["og"])}">',f'<meta property="og:image" content="{e(image)}">','<meta name="twitter:card" content="summary_large_image">',f'<meta name="twitter:title" content="{e(title)}">',f'<meta name="twitter:description" content="{e(desc)}">',f'<meta name="twitter:image" content="{e(image)}">',f'<script type="application/ld+json">{js}</script>',f'<script src="{e(assets["site.js"])}" defer></script>']
+    rows=['<meta charset="utf-8">','<meta name="viewport" content="width=device-width, initial-scale=1">',"<meta http-equiv=\"Content-Security-Policy\" content=\"default-src 'none'; img-src 'self'; style-src 'self'; script-src 'self'; base-uri 'none'; form-action 'none'\">",f'<title>{e(title)}</title>',f'<meta name="description" content="{e(desc)}">',f'<meta name="author" content="{e(author)}">','<meta name="color-scheme" content="light dark">','<meta name="theme-color" content="#F8F8F6" media="(prefers-color-scheme: light)">','<meta name="theme-color" content="#0B0D10" media="(prefers-color-scheme: dark)">',f'<link rel="canonical" href="{e(canonical)}">',*(f'<link rel="alternate" hreflang="{e(lang)}" href="{e(url)}">' for lang,url in alternates),*icon_links(assets),f'<link rel="stylesheet" href="{e(assets["site.css"])}">',f'<link rel="stylesheet" href="{e(assets["blog.css"])}">',f'<meta property="og:type" content="{"article" if a else "website"}">',f'<meta property="og:title" content="{e(title)}">',f'<meta property="og:description" content="{e(desc)}">',f'<meta property="og:url" content="{e(canonical)}">',f'<meta property="og:locale" content="{e(page["og"])}">',f'<meta property="og:image" content="{e(image)}">','<meta name="twitter:card" content="summary_large_image">',f'<meta name="twitter:title" content="{e(title)}">',f'<meta name="twitter:description" content="{e(desc)}">',f'<meta name="twitter:image" content="{e(image)}">',f'<script type="application/ld+json">{js}</script>',f'<script src="{e(assets["site.js"])}" defer></script>']
     return '\n'.join(rows)

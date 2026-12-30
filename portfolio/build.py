@@ -87,7 +87,7 @@ def head(page: dict, t: dict, facts: dict, assets: dict, jsonld: str) -> str:
         *(f'<link rel="alternate" hreflang="{o["lang"]}" href="{ORIGIN}/{o["path"]}">' for o in facts["locales"]),
         f'<link rel="alternate" hreflang="x-default" href="{ORIGIN}/">',
         '<link rel="ard" href="/.well-known/ard.json">',
-        '<link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">',
+        *blog.icon_links(assets),
         f'<link rel="stylesheet" href="{assets["site.css"]}">',
         f'<link rel="stylesheet" href="{assets["edition-gallery.css"]}">',
         f'<link rel="stylesheet" href="{assets["blog.css"]}">',
