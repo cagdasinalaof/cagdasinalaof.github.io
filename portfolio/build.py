@@ -172,12 +172,13 @@ def hero(t: dict, facts: dict, assets: dict) -> str:
     who, x = facts["person"]["links"], t["hero"]
     links = "".join(f"<li>{link(who[k], t['links'][k], ' rel=' + chr(34) + 'me' + chr(34))}</li>"
                     for k in ("orcid", "github", "author"))
-    return f"""<section class="hero wrap" aria-labelledby="top">
+    return f"""<section class="hero" aria-labelledby="top">
+<div class="hero-inner wrap">
 <div class="hero-head"><p class="eyebrow">{tx(x['eyebrow'])}</p>
 <h1 id="top"><b>{h(facts['person']['name'])} —</b> <span>{tx(x['tagline'])}</span></h1></div>
 <div class="author-portrait"><img src="{assets['author-banner.webp']}" width="1024" height="565" alt="{h(facts['person']['name'])}" fetchpriority="high"></div>
 <div class="hero-body"><p class="thesis">{tx(x['thesis'])}</p><ul class="links">{links}</ul></div>
-</section>"""
+</div></section>"""
 
 
 def projects(page: dict, t: dict, facts: dict, snap: dict) -> str:
