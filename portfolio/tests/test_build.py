@@ -60,6 +60,18 @@ class Output(unittest.TestCase):
                 with self.subTest(rel), self.assertRaises(Rejected):
                     write_stage({rel: b""}, Path(tmp) / "site")
 
+    def test_compact_portfolio_structure(self):
+        for html in PAGES.values():
+            self.assertLess(html.index('class="author-portrait"'), html.index('id="books"'))
+            self.assertLess(html.index('id="discovery"'), html.index('id="portfolio-globe"'))
+            self.assertIn('class="discovery-cells"', html)
+            self.assertEqual(html.count('class="discovery-path mono"'), 8)
+            self.assertLess(html.index('id="books"'), html.index('id="projects"'))
+            self.assertIn('<details class="ig-disclosure">', html)
+            self.assertEqual(html.count('<details class="project-disclosure">'), 4)
+            self.assertIn('<details class="repo-disclosure">', html)
+            self.assertIn('class="repo-scroll" tabindex="0"', html)
+
     def test_budgets(self):
         def packed(*names):
             return sum(len(gzip.compress(FILES[n], 9, mtime=0)) for n in names)

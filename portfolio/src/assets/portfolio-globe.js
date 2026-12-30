@@ -10,7 +10,14 @@
  ko:['지리적 시각화','도시 선택','이 위치들은 지리적 예시이며 기관의 제휴를 뜻하지 않습니다.','드래그하여 회전','자동 회전','수동 모드','마우스, 터치 또는 방향키','회전 일시 정지','회전 시작','선택한 도시로 이동','도시','개 위치','도시','도시 표시','인터랙티브 지구본. 방향키로 회전하고 도시를 선택하세요.']};
  const c=C[root.dataset.locale]||C.en;
  const locations=window.INALGlobe.defaultLocations.map(l=>({...l,type:c[13],description:c[2]}));
+ const wasOpen=root.querySelector('.ig-disclosure')?.open===true;
  const instance=window.INALGlobe.mount(root,{locations,eyebrow:c[0],title:c[1],description:c[2],initialLocation:'izmir',autoRotate:true});
+ const detail=root.querySelector('.ig-detail');
+ const disclosure=document.createElement('details'); disclosure.className='ig-disclosure'; disclosure.open=wasOpen;
+ const summary=document.createElement('summary'); summary.className='ig-summary'; summary.append(document.createTextNode(c[0]));
+ const count=document.createElement('span');count.className='ig-summary-count';count.textContent=String(locations.length).padStart(2,'0')+' '+c[11];summary.append(count);
+ const body=document.createElement('div');body.className='ig-disclosure-body';
+ detail.querySelector('.ig-eyebrow')?.remove();body.append(...detail.childNodes);disclosure.append(summary,body);detail.append(disclosure);
  const set=(selector,text)=>{const el=root.querySelector(selector);if(el&&el.textContent!==text)el.textContent=text;};
  const labels=()=>{
   const state=instance.getState();

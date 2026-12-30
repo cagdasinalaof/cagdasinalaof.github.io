@@ -154,9 +154,9 @@ def globe_shell(t: dict, assets: dict) -> str:
 <div class="ig-viewport"><img src="{assets['portfolio-globe-poster.svg']}" width="620" height="620" alt="{h(x['alt'])}"></div>
 <div class="ig-controls"><span class="ig-controls-info">{h(c[6])}</span><button type="button" class="ig-btn" aria-pressed="false" disabled>{h(c[8])}</button><button type="button" class="ig-btn ig-secondary" disabled>{h(c[9])}</button></div>
 <div class="ig-current"><span class="ig-current-label">İzmir</span><span class="ig-current-country">Türkiye</span></div></section>
-<section class="ig-detail"><p class="ig-eyebrow">{h(c[0])}</p><h2 class="ig-title">{h(c[1])}</h2><p class="ig-intro">{h(c[2])}</p>
+<section class="ig-detail"><details class="ig-disclosure"><summary class="ig-summary">{h(c[0])}<span class="ig-summary-count">06 {h(c[11])}</span></summary><div class="ig-disclosure-body"><h2 class="ig-title">{h(c[1])}</h2><p class="ig-intro">{h(c[2])}</p>
 <div class="ig-list-head"><span>{h(c[10])}</span><span class="ig-count">06 {h(c[11])}</span></div>
-<div class="ig-list" aria-label="{h(c[12])}">{buttons}</div><div class="ig-location-detail"></div></section></div>"""
+<div class="ig-list" aria-label="{h(c[12])}">{buttons}</div><div class="ig-location-detail"></div></div></details></section></div>"""
 
 
 def hero(t: dict, facts: dict, assets: dict) -> str:
@@ -166,9 +166,7 @@ def hero(t: dict, facts: dict, assets: dict) -> str:
     return f"""<section class="hero wrap" aria-labelledby="top">
 <div class="hero-head"><p class="eyebrow">{tx(x['eyebrow'])}</p>
 <h1 id="top"><b>{h(facts['person']['name'])} —</b> <span>{tx(x['tagline'])}</span></h1></div>
-<figure class="figure"><div class="frame"><i></i><i></i>
-{globe_shell(t, assets)}</div>
-<figcaption>{tx(x['caption'])}</figcaption></figure>
+<div class="author-portrait"><img src="{assets['author-banner.webp']}" width="1024" height="565" alt="{h(facts['person']['name'])}" fetchpriority="high"></div>
 <div class="hero-body"><p class="thesis">{tx(x['thesis'])}</p><ul class="links">{links}</ul></div>
 </section>"""
 
@@ -182,8 +180,8 @@ def projects(page: dict, t: dict, facts: dict, snap: dict) -> str:
         links = "".join(
             f"<li>{link(url, t['links'][kind].replace('{version}', item.get('version', '')))}</li>"
             for kind, url in item["links"])
-        cards.append(f"""<article class="card"><header><h3>{tx(item['title'])}</h3><p class="chip {item['tone']}">{tx(c['status'])}</p></header>
-<dl class="ledger">{rows}</dl><ul class="links">{links}</ul></article>""")
+        cards.append(f"""<details class="project-disclosure"><summary><h3><span>{tx(item['title'])}</span><span class="chip {item['tone']}">{tx(c['status'])}</span></h3></summary><div class="project-body">
+<dl class="ledger">{rows}</dl><ul class="links">{links}</ul></div></details>""")
     known = {i["repo"] for i in facts["projects"]}
     described = {r["name"]: r["description"] for r in snap["repos"]}
     for extra in snap["readme"]["flagship"]:
@@ -191,12 +189,12 @@ def projects(page: dict, t: dict, facts: dict, snap: dict) -> str:
             continue
         raw = described[extra["repo"]]
         text = f'<p>{en(raw, page)}</p><p class="mono">{tx(t["repos"]["untranslated"])}</p>' if raw else ""
-        cards.append(f"""<article class="card"><header><h3>{en(extra['title'], page)}</h3></header>
+        cards.append(f"""<details class="project-disclosure"><summary><h3>{en(extra['title'], page)}</h3></summary><div class="project-body">
 {text}<p class="note">{tx(t['repos']['listed'])}</p>
-<ul class="links"><li>{link(f"{GITHUB}/{extra['repo']}", t['links']['source'])}</li></ul></article>""")
+<ul class="links"><li>{link(f"{GITHUB}/{extra['repo']}", t['links']['source'])}</li></ul></div></details>""")
     return f"""<section id="projects" class="section wrap" aria-labelledby="h-projects">
 <div class="split"><h2 id="h-projects">{tx(p['title'])}</h2><p class="intro">{tx(p['intro'])}</p></div>
-<div class="grid two">{''.join(cards)}</div></section>"""
+<div class="project-stack">{''.join(cards)}</div></section>"""
 
 
 def repositories(page: dict, t: dict, facts: dict, snap: dict) -> str:
@@ -222,7 +220,7 @@ def repositories(page: dict, t: dict, facts: dict, snap: dict) -> str:
     bio_html = f'<p class="note"><b>{tx(r["bio"])}</b><br>{en(bio, page)}</p>' if bio else ""
     return f"""<section id="repositories" class="section wrap split" aria-labelledby="h-repos">
 <div><h2 id="h-repos">{tx(r['title'])}</h2><p>{tx(r['intro'])}</p>{bio_html}</div>
-<ul class="rows repos">{''.join(rows)}</ul></section>"""
+<details class="repo-disclosure"><summary>{tx(r['title'])}<span class="repo-count mono">{len(rows)}</span></summary><div class="repo-scroll" tabindex="0" role="region" aria-label="{h(r['title'])}"><ul class="rows repos">{''.join(rows)}</ul></div></details></section>"""
 
 
 def research(t: dict) -> str:
@@ -266,15 +264,15 @@ def practice(t: dict, facts: dict) -> str:
 <div class="grid three">{eco}</div></section>"""
 
 
-def discovery(t: dict, facts: dict) -> str:
+def discovery(t: dict, facts: dict, assets: dict) -> str:
     d = t["discovery"]
     def parts(path):  # a long address may wrap after a slash, never inside a name
         return "<wbr>".join(f'<span class="nb">{h(s)}</span>' for s in re.findall(r"[^/]*/|[^/]+$", path))
-    rows = "".join(f'<li><a class="mono" href="{path}">{parts(path)}</a><p>{tx(d["items"][key])}</p></li>'
+    rows = "".join(f'<li><a href="{path}"><span class="discovery-path mono">{parts(path)}</span><span class="discovery-desc">{tx(d["items"][key])}</span></a></li>'
                    for key, path in facts["discovery"])
-    return f"""<section id="discovery" class="section wrap split" aria-labelledby="h-discovery">
-<div><h2 id="h-discovery">{tx(d['title'])}</h2><p>{tx(d['intro'])}</p></div>
-<ul class="rows files">{rows}</ul></section>"""
+    return f"""<section id="discovery" class="section wrap" aria-labelledby="h-discovery">
+<div class="discovery-heading"><h2 id="h-discovery">{tx(d['title'])}</h2><p>{tx(d['intro'])}</p></div>
+<div class="discovery-layout"><figure class="discovery-globe"><div class="frame"><i></i><i></i>{globe_shell(t, assets)}</div><figcaption>{tx(t['hero']['caption'])}</figcaption></figure><ul class="discovery-cells">{rows}</ul></div></section>"""
 
 
 def footer(page: dict, t: dict, facts: dict, snap: dict) -> str:
@@ -356,9 +354,9 @@ def render_site(snap: dict, content: Path = CONTENT, src: Path = SRC) -> dict[st
     for page in facts["locales"]:
         t = load_json(content / f"{page['key']}.json")
         body = "\n".join([
-            hero(t, facts, assets), projects(page, t, facts, snap), repositories(page, t, facts, snap),
-            research(t), publications(t, facts, snap), render_book_gallery(page["lang"], editions=snap.get("books")),
-            practice(t, facts), discovery(t, facts)])
+            hero(t, facts, assets), render_book_gallery(page["lang"], editions=snap.get("books")), projects(page, t, facts, snap), repositories(page, t, facts, snap),
+            research(t), publications(t, facts, snap),
+            practice(t, facts), discovery(t, facts, assets)])
         html = (f'<!doctype html>\n<html lang="{page["lang"]}">\n<head>\n'
                 f"{head(page, t, facts, assets, structured_data(page, t, facts, snap))}\n</head>\n<body>\n"
                 f'<a class="skip" href="#main">{h(t["ui"]["skip"])}</a>\n{masthead(page, t, facts)}\n'
