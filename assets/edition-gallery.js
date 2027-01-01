@@ -40,16 +40,20 @@
     var body = required(root.querySelector('.eg-body'), 'body');
     var list = required(root.querySelector('.eg-list'), 'list');
     var items = Array.prototype.map.call(list.children, function (node) {
-      return {
-        node: node,
-        id: required(node.dataset.edition, 'edition'),
-        status: required(node.dataset.egStatus, 'status text'),
-        cover: required(node.querySelector('.eg-cover'), 'cover'),
-        link: required(node.querySelector('.eg-cover-link[href]'), 'cover link'),
-        caption: required(node.querySelector('.eg-caption'), 'caption'),
-        band: required(node.querySelector('.eg-band'), 'details'),
-        pick: element('button', 'eg-pick', { type: 'button', 'aria-label': required(node.dataset.egPick, 'label') })
-      };
+      var id = required(node.dataset.edition, 'title');
+      var visuals = Array.from(node.querySelectorAll('.eg-visual'));
+      var variants = visuals.map(function (visual) {
+        var language = visual.dataset.egVariant || node.dataset.bookLanguage || id;
+        var caption = visual.dataset.egVariant ? node.querySelector('.eg-caption[data-eg-variant="' + language + '"]') : node.querySelector('.eg-caption');
+        var band = visual.dataset.egVariant ? node.querySelector('.eg-band[data-eg-variant="' + language + '"]') : node.querySelector('.eg-band');
+        return {language: language, visual: visual, cover: required(visual.querySelector('.eg-cover'),'cover'),
+          link: required(visual.querySelector('.eg-cover-link[href], .eg-cover-link[data-eg-pending]'),'cover or pending preview'),
+          caption: required(caption,'caption'), band: required(band,'details')};
+      });
+      required(variants.length, 'at least one edition');
+      return {node:node,id:id,kind:node.dataset.egKind || 'published',variants:variants,
+        status:required(node.dataset.egStatus,'status text'),
+        pick: element('button','eg-pick',{type:'button','aria-label':required(node.dataset.egPick,'label')})};
     });
     required(items.length > 1, 'editions');
 
@@ -60,12 +64,28 @@
     var count = element('span', 'eg-count');
     var track = element('span', 'eg-track');
     var live = element('p', 'eg-sr eg-status', { role: 'status' });
-    var current = 0;
+    var languageSelect = root.querySelector('.eg-language-select');
+    var preferredLanguage = root.dataset.egLanguage || 'tr';
+    var current = Math.max(0, items.findIndex(function(item) { return item.id === root.dataset.egCurrent; }));
+    var langNames = {tr:'Türkçe',en:'English',es:'Español',ko:'한국어'};
 
+    function activate(item, desired) {
+      var variant = item.variants.find(function(v) { return v.language === desired; }) || item.variants[0];
+      item.variants.forEach(function(v) {
+        var active = v === variant;
+        [v.visual, v.caption, v.band].forEach(function(el) { el.hidden = !active; });
+        v.link.inert = true; v.caption.inert = true; v.band.inert = true;
+      });
+      item.active = variant;
+      item.cover = variant.cover; item.link = variant.link; item.caption = variant.caption; item.band = variant.band;
+      item.node.dataset.egActiveLanguage = variant.language;
+      item.cover.append(item.pick);
+    }
     function show(index) {
       var total = items.length;
       current = (index + total) % total;
       items.forEach(function (item, position) {
+        activate(item, preferredLanguage);
         var distance = (position - current + total) % total;
         var selected = distance === 0;
         item.node.dataset.egPos = selected ? 'current' : distance === 1 ? 'next' : distance === total - 1 ? 'prev' : 'far';
@@ -74,10 +94,21 @@
         item.band.inert = !selected;
         item.pick.hidden = selected;
       });
-      root.dataset.egCurrent = items[current].id;
+      var active = items[current];
+      root.dataset.egCurrent = active.id;
+      root.dataset.egKind = active.kind;
+      root.dataset.egLanguage = active.active.language;
       count.textContent = (current + 1) + ' / ' + total;
       track.style.setProperty('--eg-index', current);
-      live.textContent = items[current].status;
+      live.textContent = active.status + ' — ' + (langNames[active.active.language] || active.active.language);
+      if (languageSelect) {
+        Array.from(languageSelect.options).forEach(function(option) {
+          var available = active.variants.some(function(v) { return v.language === option.value; });
+          option.disabled = !available;
+          option.textContent = option.dataset.egLabel + (available ? (active.kind === 'pending' ? ' — Yayın hazırlığında' : '') : ' — hazırlanacak');
+        });
+        languageSelect.value = active.active.language;
+      }
     }
 
     // Selecting a cover hides the control that had focus, so hand focus to the cover now in front.
@@ -89,7 +120,17 @@
 
     progress.append(track, count);
     track.style.setProperty('--eg-total', items.length);
-    show(0);
+    show(current);
+    if (languageSelect) {
+      languageSelect.disabled = false;
+      languageSelect.addEventListener('change', function() {
+        var item = items[current];
+        var desired = languageSelect.value;
+        if (item.variants.some(function(v) { return v.language === desired; })) {
+          preferredLanguage = desired; show(current);
+        } else languageSelect.value = item.active.language;
+      });
+    }
     items.forEach(function (item, index) {
       item.cover.append(item.pick);
       item.pick.addEventListener('click', function () { select(index); });
@@ -169,6 +210,8 @@
       } catch (error) {
         root.querySelectorAll('.eg-controls, .eg-pick').forEach(function (node) { node.remove(); });
         root.querySelectorAll('[inert]').forEach(function (node) { node.inert = false; });
+        root.querySelectorAll('[data-eg-variant][hidden]').forEach(function(node){node.hidden=false;});
+        var select = root.querySelector('.eg-language-select'); if (select) select.disabled = true;
         root.dataset.egState = 'list';
         console.warn(error.message);
       }

@@ -488,3 +488,33 @@
 
 /* Portfolio integration: retain the approved central author alignment. */
 .edition-gallery .eg-author {max-width:none; margin-inline:auto; text-align:center;}
+
+/* Independent language selector inside each coverflow. Native select retains keyboard behaviour. */
+.edition-gallery .eg-language-switch { display:flex; flex-wrap:wrap; align-items:center; justify-content:center; gap:.55rem; margin:.75rem auto 1rem; color:var(--text-2,inherit); }
+.edition-gallery .eg-language-switch select { font:inherit; color:inherit; background:var(--surface,#fff); border:1px solid var(--line,#777); border-radius:.25rem; padding:.45rem .65rem; max-width:100%; }
+.edition-gallery .eg-cover-link[data-eg-pending] { cursor:default; }
+.edition-gallery .eg-cover-link[data-eg-pending]:focus-visible,.edition-gallery .eg-language-switch select:focus-visible { outline:2px solid currentColor; outline-offset:4px; }
+.edition-gallery .eg-facts dd .chip { display:inline-block; margin:.1rem; }
+.edition-gallery .eg-facts dd .chip[aria-disabled=true] { opacity:.72; }
+
+/* Unified title-level coverflow: edition content inside Intelligence stays intact. */
+.edition-gallery [data-eg-variant][hidden] { display:none !important; }
+.edition-gallery .eg-item[data-eg-active-language="tr"][data-edition="intelligence"] { --glow:#503439; --tint:#2b1b20; }
+.edition-gallery .eg-item[data-eg-active-language="es"][data-edition="intelligence"] { --glow:#51432f; --tint:#2b2319; }
+.edition-gallery:is([data-eg-kind="pending"], [data-eg-kind="new-release"]) .eg-caption > p:not(.eg-author) { max-width:60ch; margin-inline:auto; text-align:center; }
+.edition-gallery:is([data-eg-kind="pending"], [data-eg-kind="new-release"]) .eg-body { --eg-caption:6rem; --eg-band:19rem; }
+.edition-gallery:is([data-eg-kind="pending"], [data-eg-kind="new-release"]) .eg-band { display:grid; align-content:start; gap:.75rem; padding:1.25rem 1rem; }
+.edition-gallery:is([data-eg-kind="pending"], [data-eg-kind="new-release"]) .eg-facts { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:.5rem 1rem; min-width:0; }
+.edition-gallery:is([data-eg-kind="pending"], [data-eg-kind="new-release"]) .eg-fact { min-width:0; }
+.edition-gallery:is([data-eg-kind="pending"], [data-eg-kind="new-release"]) .eg-fact dd { white-space:normal; line-height:1.5rem; overflow-wrap:anywhere; }
+.edition-gallery:is([data-eg-kind="pending"], [data-eg-kind="new-release"]) .eg-fact:last-child { grid-column:1/-1; }
+.edition-gallery:is([data-eg-kind="pending"], [data-eg-kind="new-release"]) .eg-fact:last-child dd { display:flex; flex-wrap:wrap; gap:.3rem; }
+.edition-gallery:is([data-eg-kind="pending"], [data-eg-kind="new-release"]) .eg-fact:last-child dd .chip { max-width:100%; white-space:normal; }
+.edition-gallery:is([data-eg-kind="pending"], [data-eg-kind="new-release"]) .eg-shops-label { text-align:start; }
+.edition-gallery:is([data-eg-kind="pending"], [data-eg-kind="new-release"]) .eg-more { display:none; }
+@container edition-gallery (min-width:44rem) {
+ .edition-gallery:is([data-eg-kind="pending"], [data-eg-kind="new-release"]) .eg-body { --eg-band:12rem; }
+ .edition-gallery:is([data-eg-kind="pending"], [data-eg-kind="new-release"]) .eg-band { padding:1.25rem var(--eg-gutter,clamp(1rem,4cqi,4rem)); }
+ .edition-gallery:is([data-eg-kind="pending"], [data-eg-kind="new-release"]) .eg-facts { grid-template-columns:repeat(2,minmax(0,1fr)) minmax(0,3fr); }
+ .edition-gallery:is([data-eg-kind="pending"], [data-eg-kind="new-release"]) .eg-fact:last-child { grid-column:auto; }
+}
